@@ -57,9 +57,9 @@ export const skills = [
 ];
 
 export const socialLinks = [
-  { href: '#', icon: Github, label: 'GitHub' },
-  { href: '#', icon: Linkedin, label: 'LinkedIn' },
-  { href: '#', icon: Instagram, label: 'Instagram' },
+  { href: 'https://github.com/MilagrosTongo', icon: Github, label: 'GitHub' },
+  { href: 'https://www.linkedin.com/in/milagros-tongo-6693b933b/', icon: Linkedin, label: 'LinkedIn' },
+  { href: 'https://www.instagram.com/mily.u_u/', icon: Instagram, label: 'Instagram' },
 ];
 
 export const navLinks = [
