@@ -66,7 +66,7 @@ export function ContactSection() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label htmlFor="name">Name</Label>
-                  <Input id="name" name="name" placeholder="Your Name" required className="bg-card" />
+                  <Input id="name" name="name" placeholder="Your Name" required />
                   {state.errors?.name && (
                     <p className="text-sm text-destructive">
                       {state.errors.name[0]}
@@ -81,7 +81,6 @@ export function ContactSection() {
                     type="email"
                     placeholder="your@email.com"
                     required
-                    className="bg-card"
                   />
                   {state.errors?.email && (
                     <p className="text-sm text-destructive">
@@ -98,7 +97,6 @@ export function ContactSection() {
                   placeholder="Your message..."
                   required
                   minLength={10}
-                  className="bg-card"
                 />
                 {state.errors?.message && (
                   <p className="text-sm text-destructive">
