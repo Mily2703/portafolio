@@ -1,23 +1,49 @@
+'use client';
 import Image from 'next/image';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase } from 'lucide-react';
+import { Cat, MapPin, Briefcase, Globe } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
+import { useTranslation } from 'react-i18next';
 
 export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
+  const { t, i18n } = useTranslation();
+
+  const changeLanguage = (lng: string) => {
+    i18n.changeLanguage(lng);
+  };
 
   return (
     <div className="hidden lg:block p-4 sticky top-0 h-screen">
-        <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
+      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full m-4">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
             <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
             </div>
-            <ThemeToggle />
+            <div className="flex items-center gap-2">
+                <ThemeToggle />
+                <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                    <Button variant="outline" size="icon">
+                        <Globe className="h-5 w-5" />
+                    </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent>
+                    <DropdownMenuItem onClick={() => changeLanguage('en')}>English</DropdownMenuItem>
+                    <DropdownMenuItem onClick={() => changeLanguage('es')}>Español</DropdownMenuItem>
+                    </DropdownMenuContent>
+                </DropdownMenu>
+            </div>
         </div>
 
         <div className="flex justify-center">
@@ -34,14 +60,14 @@ export function Sidebar() {
         </div>
 
         <div className="text-center space-y-1">
-            <p className="text-sm text-muted-foreground">Specialization:</p>
+            <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
                 <Briefcase className='w-4 h-4' /> UI/UX designer and frontend developer
             </p>
         </div>
 
         <div className="text-center space-y-1">
-            <p className="text-sm text-muted-foreground">Based in:</p>
+            <p className="text-sm text-muted-foreground">{t('sidebar.basedIn')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
                 <MapPin className='w-4 h-4' /> Odessa, Ukraine
             </p>
@@ -59,7 +85,7 @@ export function Sidebar() {
         
         <div className="!mt-auto">
             <Button asChild size="lg" className="w-full">
-                <Link href="#contact">Let's Work Together</Link>
+                <Link href="#contact">{t('sidebar.letsWorkTogether')}</Link>
             </Button>
         </div>
         </aside>

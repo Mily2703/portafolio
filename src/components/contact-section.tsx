@@ -9,6 +9,9 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Button } from '@/components/ui/button';
 import { Loader2 } from 'lucide-react';
+import { useScrollAnimation } from '@/hooks/use-scroll-animation';
+import { motion } from 'framer-motion';
+
 
 const initialState = {
   message: '',
@@ -30,6 +33,8 @@ export function ContactSection() {
   const [state, formAction] = useFormState(submitContactForm, initialState);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
+    const { ref, controls } = useScrollAnimation();
+
 
   useEffect(() => {
     if (state.message) {
@@ -50,7 +55,18 @@ export function ContactSection() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="w-full py-16 md:py-24 lg:py-32">
+    <motion.section
+      ref={ref}
+      id="contact"
+      className="w-full py-16 md:py-24 lg:py-32"
+      initial="hidden"
+      animate={controls}
+      variants={{
+        visible: { opacity: 1, y: 0 },
+        hidden: { opacity: 0, y: 50 },
+      }}
+      transition={{ duration: 0.5 }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto max-w-xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
@@ -108,6 +124,6 @@ export function ContactSection() {
             </form>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

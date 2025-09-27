@@ -1,8 +1,24 @@
+'use client';
 import { skills } from '@/lib/data';
+import { useScrollAnimation } from '@/hooks/use-scroll-animation';
+import { motion } from 'framer-motion';
 
 export function SkillsSection() {
+    const { ref, controls } = useScrollAnimation();
+
   return (
-    <section id="skills" className="w-full py-16 md:py-24 lg:py-32">
+    <motion.section
+        ref={ref}
+        id="skills"
+        className="w-full py-16 md:py-24 lg:py-32"
+        initial="hidden"
+        animate={controls}
+        variants={{
+        visible: { opacity: 1, y: 0 },
+        hidden: { opacity: 0, y: 50 },
+        }}
+        transition={{ duration: 0.5 }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
@@ -29,6 +45,6 @@ export function SkillsSection() {
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

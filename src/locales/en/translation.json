@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "specialization": "Specialization:",
+    "basedIn": "Based in:",
+    "letsWorkTogether": "Let's Work Together"
+  },
+  "nav": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "about": "About Me",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Let's meet!",
+    "title": "I'm Alex Walker",
+    "subtitle": "Digital designer and illustrator.",
+    "myWorks": "My Works",
+    "downloadCV": "Download CV"
+  }
+}

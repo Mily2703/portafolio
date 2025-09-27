@@ -9,10 +9,12 @@ import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { usePathname } from 'next/navigation';
 import { ThemeToggle } from './theme-toggle';
+import { useTranslation } from 'react-i18next';
 
 export function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
+  const { t } = useTranslation();
 
   const navItems = navLinks.map((link) => {
     const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
@@ -26,7 +28,7 @@ export function Header() {
         )}
         onClick={() => isMenuOpen && setMenuOpen(false)}
       >
-        {link.label}
+        {t(`nav.${link.label.toLowerCase().replace(' ', '')}`)}
       </Link>
     </Button>
   )});

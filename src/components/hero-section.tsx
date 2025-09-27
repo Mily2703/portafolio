@@ -1,24 +1,27 @@
+'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowDown, Download } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 export function HeroSection() {
+    const { t } = useTranslation();
   return (
     <section id="home" className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40">
       <div className="container relative z-10 mx-auto px-4 md:px-6">
         <div className="max-w-3xl text-center mx-auto">
-          <p className="text-lg text-primary font-medium">Let's meet!</p>
+          <p className="text-lg text-primary font-medium">{t('hero.greeting')}</p>
           <h1 className="font-headline text-5xl font-bold tracking-tighter text-foreground sm:text-6xl md:text-7xl lg:text-8xl">
-            I'm Alex Walker
+            {t('hero.title')}
             <br />
-            Digital designer and illustrator.
+            {t('hero.subtitle')}
           </h1>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Button asChild size="lg" className="group">
-              <Link href="#projects">My Works <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
+              <Link href="#projects">{t('hero.myWorks')} <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
             </Button>
             <Button asChild size="lg" variant="outline">
-              <a href="/cv.pdf" download>Download CV <Download className="ml-2 h-5 w-5" /></a>
+              <a href="/cv.pdf" download>{t('hero.downloadCV')} <Download className="ml-2 h-5 w-5" /></a>
             </Button>
           </div>
         </div>

@@ -1,0 +1,21 @@
+{
+  "sidebar": {
+    "specialization": "Especialización:",
+    "basedIn": "Residente en:",
+    "letsWorkTogether": "Trabajemos Juntos"
+  },
+  "nav": {
+    "home": "Inicio",
+    "portfolio": "Portafolio",
+    "about": "Sobre Mí",
+    "skills": "Habilidades",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "¡Conozcámonos!",
+    "title": "Soy Alex Walker",
+    "subtitle": "Diseñador digital e ilustrador.",
+    "myWorks": "Mis Trabajos",
+    "downloadCV": "Descargar CV"
+  }
+}
