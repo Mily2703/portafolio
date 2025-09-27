@@ -5,7 +5,7 @@ import { ThemeProvider } from '@/components/theme-provider';
 import { I18nProvider } from '@/components/i18n-provider';
 
 export const metadata: Metadata = {
-  title: 'Code Canvas',
+  title: 'Milagros Tongo',
   description: 'Creative portfolio for a full-stack developer.',
 };
 
