@@ -25,26 +25,26 @@
   "projects": {
     "title": "My Works",
     "description": "Here are some of the projects I've worked on. Feel free to explore them.",
-    "ecommerce": {
-      "name": "E-commerce Platform",
-      "description": "A full-featured e-commerce platform with a custom CMS, payment gateway integration, and a responsive user interface."
+    "peaceapp": {
+      "name": "PeaceApp",
+      "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time."
     },
-    "chat": {
-      "name": "Real-time Chat Application",
-      "description": "A real-time chat application using WebSockets, allowing users to join rooms and communicate instantly."
+    "recipremia": {
+      "name": "Recipremia",
+      "description": "Landing page for an eco-friendly app that rewards recycling. The design is clean, responsive."
     },
-    "management": {
-      "name": "Project Management Tool",
-      "description": "A Kanban-style project management tool with drag-and-drop functionality, user authentication, and team collaboration features."
+    "finbalance": {
+      "name": "Finbalance",
+      "description": "Personal financial management web app with dynamic graphs."
     }
   },
   "about": {
     "title": "About Me",
     "description": "I am a passionate full-stack developer with a knack for creating dynamic and user-friendly web applications. With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life, from concept to deployment. I am always eager to learn new technologies and take on challenging projects.",
     "experienceLabel": "Experience",
-    "experienceValue": "1+ Years",
+    "experienceValue": "3+ Years",
     "projectsLabel": "Projects",
-    "projectsValue": "10+ Completed"
+    "projectsValue": "6+ Completed"
   },
   "skills": {
     "title": "My Skills",

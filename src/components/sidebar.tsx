@@ -85,11 +85,11 @@ export function Sidebar() {
         </div>
 
         <div className="space-y-4 border-t pt-4 text-sm">
-            <a href="mailto:milytongo@gmail.com" className="group flex items-center gap-3 transition-colors hover:text-primary">
+            <a href="mailto:milytongo@gmail.com" className="group flex items-center justify-center gap-3 transition-colors hover:text-primary">
                 <Mail className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
                 <span>milytongo@gmail.com</span>
             </a>
-            <a href="tel:+51928358419" className="group flex items-center gap-3 transition-colors hover:text-primary">
+            <a href="tel:+51928358419" className="group flex items-center justify-center gap-3 transition-colors hover:text-primary">
                 <Phone className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
                 <span>+51 928 358 419</span>
             </a>

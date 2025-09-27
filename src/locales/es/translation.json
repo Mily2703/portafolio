@@ -25,17 +25,17 @@
   "projects": {
     "title": "Mis Trabajos",
     "description": "Estos son algunos de los proyectos en los que he trabajado. Siéntete libre de explorarlos.",
-    "ecommerce": {
-      "name": "Plataforma de E-commerce",
-      "description": "Una plataforma de comercio electrónico con todas las funciones, un CMS personalizado, integración de pasarela de pago y una interfaz de usuario receptiva."
+    "peaceapp": {
+      "name": "PeaceApp",
+      "description": "Aplicación web que permite reportar y visualizar incidentes según tu ubicación, ayudándote a tomar decisiones seguras en tiempo real."
     },
-    "chat": {
-      "name": "Aplicación de Chat en Tiempo Real",
-      "description": "Una aplicación de chat en tiempo real que utiliza WebSockets, permitiendo a los usuarios unirse a salas y comunicarse al instante."
+    "recipremia": {
+      "name": "Recipremia",
+      "description": "Landing page para una app ecológica que premia el reciclaje. El diseño es limpio, responsivo."
     },
-    "management": {
-      "name": "Herramienta de Gestión de Proyectos",
-      "description": "Una herramienta de gestión de proyectos estilo Kanban con funcionalidad de arrastrar y soltar, autenticación de usuarios y funciones de colaboración en equipo."
+    "finbalance": {
+      "name": "Finbalance",
+      "description": "Aplicación web de gestión financiera personal con grafico dinámicos."
     }
   },
   "about": {
