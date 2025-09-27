@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase, Globe } from 'lucide-react';
+import { Cat, MapPin, Briefcase, Globe, Instagram } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
 import {
   DropdownMenu,
@@ -23,8 +23,8 @@ export function Sidebar() {
   };
 
   return (
-    <div className="hidden lg:block p-4 sticky top-0 h-dvh">
-      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full m-4">
+    <div className="hidden lg:block p-4 sticky top-0 h-screen">
+      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
