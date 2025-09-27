@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract representation of an e-commerce platform",
+      "imageUrl": "https://images.unsplash.com/photo-1542744094-3a31f272c490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWIlMjBkZXNpZ258ZW58MHx8fHwxNzU4OTA2Mjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web design"
+    },
+    {
+      "id": "project-2",
+      "description": "Abstract representation of a chat application",
+      "imageUrl": "https://images.unsplash.com/photo-1756903646251-5f9d4154fe80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21tdW5pY2F0aW9uJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3NTg5MzgyMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "communication technology"
+    },
+    {
+      "id": "project-3",
+      "description": "Abstract representation of a project management tool",
+      "imageUrl": "https://images.unsplash.com/photo-1753715613409-53b921b7b1b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvcmdhbml6YXRpb24lMjBwcm9kdWN0aXZpdHl8ZW58MHx8fHwxNzU4OTM4MjI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organization productivity"
+    },
+    {
+      "id": "about-me",
+      "description": "A professional portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1689218742383-c4e7b8494e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXZlbG9wZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4OTM3NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "developer portrait"
+    }
+  ]
 }
