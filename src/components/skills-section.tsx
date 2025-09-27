@@ -1,0 +1,34 @@
+import { skills } from '@/lib/data';
+
+export function SkillsSection() {
+  return (
+    <section id="skills" className="w-full py-16 md:py-24 lg:py-32">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="mb-12 text-center">
+          <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+            My Skills
+          </h2>
+          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground md:text-lg">
+            A look at the technologies and tools I excel in.
+          </p>
+        </div>
+        <div className="mx-auto grid max-w-5xl grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
+          {skills.map((skill, index) => (
+            <div
+              key={skill.name}
+              className="group flex flex-col items-center justify-center gap-4 rounded-xl border border-border/20 bg-card/50 p-6 text-center shadow-sm transition-all duration-300 hover:border-primary/50 hover:bg-primary/10 hover:shadow-lg hover:-translate-y-2"
+              style={{ animationDelay: `${index * 100}ms` }}
+            >
+              <div className="relative flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
+                <skill.icon className="h-8 w-8 text-primary transition-all duration-300 group-hover:rotate-12" />
+              </div>
+              <span className="font-medium text-sm transition-colors group-hover:text-primary-foreground">
+                {skill.name}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

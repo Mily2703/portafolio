@@ -5,11 +5,11 @@ import { ProjectsSection } from '@/components/projects-section';
 import { ContactSection } from '@/components/contact-section';
 import { Footer } from '@/components/footer';
 import { Sidebar } from '@/components/sidebar';
-import { ResumeSection } from '@/components/resume-section';
+import { SkillsSection } from '@/components/skills-section';
 
 export default function Home() {
   return (
-    <div className="flex min-h-dvh bg-background text-foreground">
+    <div className="flex min-h-dvh bg-background/80 text-foreground backdrop-blur-sm">
       <Sidebar />
       <div className="flex flex-1 flex-col">
         <Header />
@@ -17,7 +17,7 @@ export default function Home() {
           <HeroSection />
           <ProjectsSection />
           <AboutSection />
-          <ResumeSection />
+          <SkillsSection />
           <ContactSection />
         </main>
         <Footer />
