@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase, Globe, Instagram, Mail, Phone } from 'lucide-react';
+import { Cat, MapPin, Briefcase, Globe, Mail, Phone } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
 import {
   DropdownMenu,
@@ -25,7 +25,7 @@ export function Sidebar() {
 
   return (
     <div className="hidden lg:block p-4 sticky top-0 h-screen">
-      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
+      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-6 space-y-6 rounded-2xl h-full">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
@@ -47,33 +47,48 @@ export function Sidebar() {
             </div>
         </div>
 
-        <div className="flex justify-center">
-            {avatarImage && (
-            <Image
-                src={avatarImage.imageUrl}
-                alt={avatarImage.description}
-                data-ai-hint={avatarImage.imageHint}
-                width={200}
-                height={200}
-                className="rounded-2xl object-cover shadow-lg"
-            />
-            )}
+        <div className="space-y-4">
+            <div className="flex justify-center">
+                {avatarImage && (
+                <Image
+                    src={avatarImage.imageUrl}
+                    alt={avatarImage.description}
+                    data-ai-hint={avatarImage.imageHint}
+                    width={180}
+                    height={180}
+                    className="rounded-2xl object-cover shadow-lg"
+                />
+                )}
+            </div>
+
+            <div className="text-center space-y-1">
+                <p className="font-medium text-lg flex items-center justify-center gap-2">
+                    <Briefcase className='w-4 h-4' /> {t('sidebar.jobTitle')}
+                </p>
+                <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
+                <p className="text-sm text-muted-foreground flex items-center justify-center gap-2">
+                    <MapPin className='w-4 h-4' /> {t('sidebar.location')}
+                </p>
+            </div>
         </div>
 
-        <div className="text-center space-y-1">
-            <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
-            <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <Briefcase className='w-4 h-4' /> {t('sidebar.jobTitle')}
-            </p>
-        </div>
+        <Separator />
 
-        <div className="text-center space-y-1">
-            <p className="text-sm text-muted-foreground">{t('sidebar.basedIn')}</p>
-            <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <MapPin className='w-4 h-4' /> {t('sidebar.location')}
-            </p>
+        <div className="space-y-3 text-sm">
+             <a href="mailto:milytongo@gmail.com" className="group flex items-center gap-3 transition-colors hover:text-primary">
+                <div className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
+                    <Mail className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
+                </div>
+                <span>milytongo@gmail.com</span>
+            </a>
+            <a href="tel:+51928358419" className="group flex items-center gap-3 transition-colors hover:text-primary">
+                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
+                    <Phone className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
+                </div>
+                <span>+51 928 358 419</span>
+            </a>
         </div>
-
+        
         <div className="flex justify-center gap-2">
             {socialLinks.map((link) => (
             <Button asChild key={link.href} variant="outline" size="icon">
@@ -84,21 +99,6 @@ export function Sidebar() {
             ))}
         </div>
 
-        <div className="space-y-4 border-t border-border/20 pt-6 text-sm">
-            <a href="mailto:milytongo@gmail.com" className="group flex items-center justify-center gap-3 transition-colors hover:text-primary">
-                <div className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
-                    <Mail className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
-                </div>
-                <span>milytongo@gmail.com</span>
-            </a>
-            <a href="tel:+51928358419" className="group flex items-center justify-center gap-3 transition-colors hover:text-primary">
-                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
-                    <Phone className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
-                </div>
-                <span>+51 928 358 419</span>
-            </a>
-        </div>
-        
         <div className="!mt-auto">
             <Button asChild size="lg" className="w-full">
                 <Link href="#contact">{t('sidebar.letsWorkTogether')}</Link>
