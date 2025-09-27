@@ -10,7 +10,6 @@ import { cn } from '@/lib/utils';
 import { usePathname } from 'next/navigation';
 import { ThemeToggle } from './theme-toggle';
 import { useTranslation } from 'react-i18next';
-import { MobileHeaderInfo } from './mobile-header-info';
 
 export function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
@@ -40,8 +39,7 @@ export function Header() {
         'sticky top-0 z-40 w-full transition-all duration-300'
       )}
     >
-      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <MobileHeaderInfo />
+      <div className="container mx-auto flex h-20 items-center justify-end px-4 md:px-6">
         <nav className="hidden items-center gap-2 rounded-lg border bg-card/80 backdrop-blur-sm p-1 md:flex">
           {navItems}
           <ThemeToggle />
