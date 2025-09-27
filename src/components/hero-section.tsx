@@ -1,43 +1,34 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { MoveRight } from 'lucide-react';
+import { Download, ArrowDown } from 'lucide-react';
 
 export function HeroSection() {
   return (
-    <section className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40">
-      <div className="container relative z-10 mx-auto px-4 text-center md:px-6">
-        <div className="mx-auto max-w-3xl">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
-            Crafting Digital Experiences
+    <section id="home" className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40">
+      <div className="container relative z-10 mx-auto px-4 md:px-6">
+        <div className="max-w-3xl">
+          <p className="text-lg text-primary font-medium">Let's meet!</p>
+          <h1 className="font-headline text-5xl font-bold tracking-tighter text-foreground sm:text-6xl md:text-7xl lg:text-8xl">
+            I'm Alex Walker
+            <br />
+            Digital designer and illustrator.
           </h1>
-          <p className="mt-6 text-lg text-muted-foreground md:text-xl">
-            A creative full-stack developer passionate about building beautiful,
-            functional, and user-centric web applications.
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <div className="mt-8 flex flex-wrap items-center gap-4">
             <Button asChild size="lg">
-              <Link href="#projects">View My Work</Link>
+              <Link href="#projects">My Works <ArrowDown className="ml-2 h-5 w-5" /></Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="#contact">
-                Get in Touch <MoveRight className="ml-2 h-5 w-5" />
+              <Link href="#resume">
+                Download CV <Download className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>
         </div>
       </div>
-      <div className="absolute inset-0 -z-10">
+       <div className="absolute inset-0 -z-10">
         <div
-          className="absolute left-1/4 top-1/4 h-32 w-32 animate-blob rounded-full bg-accent/10 opacity-50 filter blur-3xl"
+          className="absolute right-0 top-0 h-96 w-96 animate-blob rounded-full bg-primary/10 opacity-30 filter blur-3xl"
           style={{ animationDelay: '0s' }}
-        ></div>
-        <div
-          className="absolute right-1/4 top-1/2 h-32 w-32 animate-blob rounded-full bg-primary/10 opacity-50 filter blur-3xl"
-          style={{ animationDelay: '2s' }}
-        ></div>
-        <div
-          className="absolute bottom-1/4 left-1/3 h-32 w-32 animate-blob rounded-full bg-secondary/20 opacity-50 filter blur-3xl"
-          style={{ animationDelay: '4s' }}
         ></div>
       </div>
     </section>

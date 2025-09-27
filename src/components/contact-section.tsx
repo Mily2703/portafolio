@@ -4,13 +4,6 @@ import { useFormState, useFormStatus } from 'react-dom';
 import { useEffect, useRef } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { submitContactForm } from '@/lib/actions';
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -59,22 +52,21 @@ export function ContactSection() {
   return (
     <section id="contact" className="w-full py-16 md:py-24 lg:py-32">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="mx-auto max-w-xl">
-          <Card className="shadow-lg">
-            <CardHeader className="text-center">
-              <CardTitle className="font-headline text-3xl">
-                Get in Touch
-              </CardTitle>
-              <CardDescription>
-                Have a project in mind or just want to say hi? Fill out the form
-                below.
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <form ref={formRef} action={formAction} className="space-y-4">
+        <div className="mx-auto max-w-xl text-center">
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
+              Get in Touch
+            </h2>
+            <p className="mt-4 text-muted-foreground">
+              Have a project in mind or just want to say hi? Fill out the form
+              below.
+            </p>
+        </div>
+        <div className="mx-auto max-w-xl mt-8">
+            <form ref={formRef} action={formAction} className="space-y-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label htmlFor="name">Name</Label>
-                  <Input id="name" name="name" placeholder="Your Name" required />
+                  <Input id="name" name="name" placeholder="Your Name" required className="bg-card" />
                   {state.errors?.name && (
                     <p className="text-sm text-destructive">
                       {state.errors.name[0]}
@@ -89,6 +81,7 @@ export function ContactSection() {
                     type="email"
                     placeholder="your@email.com"
                     required
+                    className="bg-card"
                   />
                   {state.errors?.email && (
                     <p className="text-sm text-destructive">
@@ -96,25 +89,25 @@ export function ContactSection() {
                     </p>
                   )}
                 </div>
-                <div className="space-y-2">
-                  <Label htmlFor="message">Message</Label>
-                  <Textarea
-                    id="message"
-                    name="message"
-                    placeholder="Your message..."
-                    required
-                    minLength={10}
-                  />
-                  {state.errors?.message && (
-                    <p className="text-sm text-destructive">
-                      {state.errors.message[0]}
-                    </p>
-                  )}
-                </div>
-                <SubmitButton />
-              </form>
-            </CardContent>
-          </Card>
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="message">Message</Label>
+                <Textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your message..."
+                  required
+                  minLength={10}
+                  className="bg-card"
+                />
+                {state.errors?.message && (
+                  <p className="text-sm text-destructive">
+                    {state.errors.message[0]}
+                  </p>
+                )}
+              </div>
+              <SubmitButton />
+            </form>
         </div>
       </div>
     </section>

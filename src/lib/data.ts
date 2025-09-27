@@ -6,6 +6,9 @@ import {
   Combine,
   Wind,
   Type,
+  Github,
+  Linkedin,
+  Twitter,
 } from 'lucide-react';
 
 export const projects = [
@@ -56,8 +59,16 @@ export const skills = [
   { name: 'Git & GitHub', icon: GitMerge },
 ];
 
+export const socialLinks = [
+  { href: '#', icon: Github, label: 'GitHub' },
+  { href: '#', icon: Linkedin, label: 'LinkedIn' },
+  { href: '#', icon: Twitter, label: 'Twitter' },
+];
+
 export const navLinks = [
-  { href: '#about', label: 'About' },
-  { href: '#projects', label: 'Projects' },
+  { href: '#home', label: 'Home' },
+  { href: '#portfolio', label: 'Portfolio' },
+  { href: '#about', label: 'About Me' },
+  { href: '#resume', label: 'Resume' },
   { href: '#contact', label: 'Contact' },
 ];
