@@ -2,12 +2,13 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, Wand2, MessageCircle } from 'lucide-react';
+import { Menu, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { usePathname } from 'next/navigation';
+import { ThemeToggle } from './theme-toggle';
 
 export function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
@@ -37,8 +38,9 @@ export function Header() {
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-end px-4 md:px-6">
-        <nav className="hidden items-center gap-2 rounded-lg border bg-card p-1 md:flex">
+        <nav className="hidden items-center gap-2 rounded-lg border bg-card/80 backdrop-blur-sm p-1 md:flex">
           {navItems}
+          <ThemeToggle />
         </nav>
         <Button asChild size="lg" className="hidden md:flex ml-4">
           <Link href="#contact">Let's Talk <MessageCircle className="ml-2 h-5 w-5" /></Link>
@@ -51,13 +53,16 @@ export function Header() {
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="top">
+            <SheetContent side="top" className='bg-background/80 backdrop-blur-sm'>
               <div className="p-6">
                 <div className="flex flex-col gap-4">
                   {navItems}
                    <Button asChild size="lg" className="mt-4">
                     <Link href="#contact">Let's Talk <MessageCircle className="ml-2 h-5 w-5" /></Link>
                   </Button>
+                  <div className="flex justify-center mt-4">
+                    <ThemeToggle />
+                  </div>
                 </div>
               </div>
             </SheetContent>

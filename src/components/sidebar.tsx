@@ -4,15 +4,19 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Cat, MapPin, Briefcase } from 'lucide-react';
+import { ThemeToggle } from './theme-toggle';
 
 export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
 
   return (
-    <aside className="hidden lg:flex flex-col w-80 bg-card border-r border-border p-8 space-y-8 sticky top-0 h-screen">
-      <div className="flex items-center gap-3">
-        <Cat className="h-8 w-8 text-primary" />
-        <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
+    <aside className="hidden lg:flex flex-col w-80 bg-card/50 backdrop-blur-sm border-r border-border/50 p-8 space-y-8 sticky top-0 h-screen">
+      <div className="flex items-center justify-between">
+        <div className='flex items-center gap-3'>
+          <Cat className="h-8 w-8 text-primary" />
+          <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
+        </div>
+        <ThemeToggle />
       </div>
 
       <div className="flex justify-center">
