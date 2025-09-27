@@ -13,6 +13,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { useTranslation } from 'react-i18next';
+import { Separator } from './ui/separator';
 
 export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
@@ -23,8 +24,8 @@ export function Sidebar() {
   };
 
   return (
-    <div className="hidden lg:block p-4 sticky top-0 h-screen">
-      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
+    <div className="hidden h-screen p-4 lg:block sticky top-0">
+      <aside className="m-4 flex h-full w-80 flex-col space-y-8 rounded-2xl border border-border/50 bg-card/50 p-8 backdrop-blur-sm">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
@@ -83,17 +84,15 @@ export function Sidebar() {
             ))}
         </div>
 
-        <div className="flex justify-center gap-2 border-t pt-4">
-          <Button asChild variant="outline" size="icon">
-            <a href="mailto:milytongo@gmail.com" aria-label="Email">
-              <Mail className="h-5 w-5" />
+        <div className="space-y-4 border-t pt-4 text-sm">
+            <a href="mailto:milytongo@gmail.com" className="group flex items-center gap-3 transition-colors hover:text-primary">
+                <Mail className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
+                <span>milytongo@gmail.com</span>
             </a>
-          </Button>
-          <Button asChild variant="outline" size="icon">
-            <a href="tel:+51928358419" aria-label="Phone">
-              <Phone className="h-5 w-5" />
+            <a href="tel:+51928358419" className="group flex items-center gap-3 transition-colors hover:text-primary">
+                <Phone className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
+                <span>+51 928 358 419</span>
             </a>
-          </Button>
         </div>
         
         <div className="!mt-auto">
