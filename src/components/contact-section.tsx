@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useFormState } from 'react-dom';
 import { useEffect, useRef } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { submitContactForm } from '@/lib/actions';
@@ -11,6 +11,8 @@ import { Button } from '@/components/ui/button';
 import { Loader2 } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
+import { useFormStatus } from 'react-dom';
+import { useTranslation } from 'react-i18next';
 
 
 const initialState = {
@@ -21,10 +23,11 @@ const initialState = {
 
 function SubmitButton() {
   const { pending } = useFormStatus();
+  const { t } = useTranslation();
   return (
     <Button type="submit" className="w-full" disabled={pending}>
       {pending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
-      Send Message
+      {t('contact.button')}
     </Button>
   );
 }
@@ -34,25 +37,26 @@ export function ContactSection() {
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
     const { ref, controls } = useScrollAnimation();
+    const { t } = useTranslation();
 
 
   useEffect(() => {
     if (state.message) {
       if (state.success) {
         toast({
-          title: 'Success!',
-          description: state.message,
+          title: t('contact.toast.successTitle'),
+          description: t(state.message),
         });
         formRef.current?.reset();
       } else {
         toast({
-          title: 'Error',
-          description: state.message,
+          title: t('contact.toast.errorTitle'),
+          description: t(state.message),
           variant: 'destructive',
         });
       }
     }
-  }, [state, toast]);
+  }, [state, toast, t]);
 
   return (
     <motion.section
@@ -70,19 +74,18 @@ export function ContactSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto max-w-xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
-              Get in Touch
+              {t('contact.title')}
             </h2>
             <p className="mt-4 text-muted-foreground">
-              Have a project in mind or just want to say hi? Fill out the form
-              below.
+              {t('contact.description')}
             </p>
         </div>
         <div className="mx-auto max-w-xl mt-8">
             <form ref={formRef} action={formAction} className="space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <Label htmlFor="name">Name</Label>
-                  <Input id="name" name="name" placeholder="Your Name" required />
+                  <Label htmlFor="name">{t('contact.nameLabel')}</Label>
+                  <Input id="name" name="name" placeholder={t('contact.namePlaceholder')} required />
                   {state.errors?.name && (
                     <p className="text-sm text-destructive">
                       {state.errors.name[0]}
@@ -90,12 +93,12 @@ export function ContactSection() {
                   )}
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="email">Email</Label>
+                  <Label htmlFor="email">{t('contact.emailLabel')}</Label>
                   <Input
                     id="email"
                     name="email"
                     type="email"
-                    placeholder="your@email.com"
+                    placeholder={t('contact.emailPlaceholder')}
                     required
                   />
                   {state.errors?.email && (
@@ -106,11 +109,11 @@ export function ContactSection() {
                 </div>
               </div>
               <div className="space-y-2">
-                <Label htmlFor="message">Message</Label>
+                <Label htmlFor="message">{t('contact.messageLabel')}</Label>
                 <Textarea
                   id="message"
                   name="message"
-                  placeholder="Your message..."
+                  placeholder={t('contact.messagePlaceholder')}
                   required
                   minLength={10}
                 />

@@ -2,9 +2,11 @@
 import { skills } from '@/lib/data';
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 
 export function SkillsSection() {
     const { ref, controls } = useScrollAnimation();
+    const { t } = useTranslation();
 
   return (
     <motion.section
@@ -22,10 +24,10 @@ export function SkillsSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
-            My Skills
+            {t('skills.title')}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground md:text-lg">
-            A look at the technologies and tools I excel in.
+            {t('skills.description')}
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">

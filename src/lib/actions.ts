@@ -3,11 +3,11 @@
 import { z } from 'zod';
 
 const contactSchema = z.object({
-  name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
-  email: z.string().email({ message: 'Please enter a valid email address.' }),
+  name: z.string().min(2, { message: 'contact.validation.nameRequired' }),
+  email: z.string().email({ message: 'contact.validation.emailInvalid' }),
   message: z
     .string()
-    .min(10, { message: 'Message must be at least 10 characters.' }),
+    .min(10, { message: 'contact.validation.messageTooShort' }),
 });
 
 export async function submitContactForm(prevState: any, formData: FormData) {
@@ -20,7 +20,7 @@ export async function submitContactForm(prevState: any, formData: FormData) {
   if (!validatedFields.success) {
     return {
       errors: validatedFields.error.flatten().fieldErrors,
-      message: 'Please correct the errors and try again.',
+      message: 'contact.validation.fixErrors',
       success: false,
     };
   }
@@ -31,7 +31,7 @@ export async function submitContactForm(prevState: any, formData: FormData) {
   console.log(validatedFields.data);
 
   return {
-    message: 'Thank you for your message! I will get back to you soon.',
+    message: 'contact.toast.successDescription',
     success: true,
     errors: {},
   };

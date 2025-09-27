@@ -20,9 +20,11 @@ import {
 } from '@/components/ui/carousel';
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 
 export function ProjectsSection() {
     const { ref, controls } = useScrollAnimation();
+    const { t } = useTranslation();
 
   return (
     <motion.section
@@ -40,11 +42,10 @@ export function ProjectsSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">
-            My Works
+            {t('projects.title')}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground md:text-lg">
-            Here are some of the projects I've worked on. Feel free to explore
-            them.
+            {t('projects.description')}
           </p>
         </div>
         <Carousel
@@ -81,9 +82,9 @@ export function ProjectsSection() {
                       )}
                       <CardHeader>
                         <CardTitle className="font-headline text-xl group-hover:text-primary transition-colors">
-                          {project.name}
+                          {t(project.name)}
                         </CardTitle>
-                        <CardDescription>{project.description}</CardDescription>
+                        <CardDescription>{t(project.description)}</CardDescription>
                       </CardHeader>
                       <CardContent>
                         <div className="flex flex-wrap gap-2">

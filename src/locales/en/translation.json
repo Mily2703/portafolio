@@ -1,21 +1,78 @@
 {
   "sidebar": {
+    "name": "Milagros Tongo",
     "specialization": "Specialization:",
     "basedIn": "Based in:",
-    "letsWorkTogether": "Let's Work Together"
+    "letsWorkTogether": "Let's Work Together",
+    "jobTitle": "Full Stack Developer",
+    "location": "Lima, Peru"
   },
   "nav": {
     "home": "Home",
     "portfolio": "Portfolio",
-    "about": "About Me",
+    "aboutme": "About Me",
     "skills": "Skills",
     "contact": "Contact"
   },
   "hero": {
     "greeting": "Let's meet!",
-    "title": "I'm Alex Walker",
-    "subtitle": "Digital designer and illustrator.",
+    "title": "I'm Milagros Tongo",
+    "subtitle": "Full Stack Developer.",
     "myWorks": "My Works",
     "downloadCV": "Download CV"
+  },
+  "projects": {
+    "title": "My Works",
+    "description": "Here are some of the projects I've worked on. Feel free to explore them.",
+    "ecommerce": {
+      "name": "E-commerce Platform",
+      "description": "A full-featured e-commerce platform with a custom CMS, payment gateway integration, and a responsive user interface."
+    },
+    "chat": {
+      "name": "Real-time Chat Application",
+      "description": "A real-time chat application using WebSockets, allowing users to join rooms and communicate instantly."
+    },
+    "management": {
+      "name": "Project Management Tool",
+      "description": "A Kanban-style project management tool with drag-and-drop functionality, user authentication, and team collaboration features."
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a passionate full-stack developer with a knack for creating dynamic and user-friendly web applications. With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life, from concept to deployment. I am always eager to learn new technologies and take on challenging projects.",
+    "experienceLabel": "Experience",
+    "experienceValue": "1+ Years",
+    "projectsLabel": "Projects",
+    "projectsValue": "10+ Completed"
+  },
+  "skills": {
+    "title": "My Skills",
+    "description": "A look at the technologies and tools I excel in."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "description": "Have a project in mind or just want to say hi? Fill out the form below.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your Name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "your@email.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Your message...",
+    "button": "Send Message",
+    "toast": {
+      "successTitle": "Success!",
+      "successDescription": "Thank you for your message! I will get back to you soon.",
+      "errorTitle": "Error",
+      "errorDescription": "Please correct the errors and try again."
+    },
+    "validation": {
+      "nameRequired": "Name must be at least 2 characters.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageTooShort": "Message must be at least 10 characters.",
+      "fixErrors": "Please correct the errors and try again."
+    }
+  },
+  "footer": {
+    "copyright": "Milagros Tongo. All rights reserved."
   }
 }

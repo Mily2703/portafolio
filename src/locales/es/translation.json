@@ -1,21 +1,78 @@
 {
   "sidebar": {
+    "name": "Milagros Tongo",
     "specialization": "Especialización:",
     "basedIn": "Residente en:",
-    "letsWorkTogether": "Trabajemos Juntos"
+    "letsWorkTogether": "Trabajemos Juntos",
+    "jobTitle": "Desarrolladora Full Stack",
+    "location": "Lima, Perú"
   },
   "nav": {
     "home": "Inicio",
     "portfolio": "Portafolio",
-    "about": "Sobre Mí",
+    "aboutme": "Sobre Mí",
     "skills": "Habilidades",
     "contact": "Contacto"
   },
   "hero": {
     "greeting": "¡Conozcámonos!",
-    "title": "Soy Alex Walker",
-    "subtitle": "Diseñador digital e ilustrador.",
+    "title": "Soy Milagros Tongo",
+    "subtitle": "Desarrolladora Full Stack.",
     "myWorks": "Mis Trabajos",
     "downloadCV": "Descargar CV"
+  },
+  "projects": {
+    "title": "Mis Trabajos",
+    "description": "Estos son algunos de los proyectos en los que he trabajado. Siéntete libre de explorarlos.",
+    "ecommerce": {
+      "name": "Plataforma de E-commerce",
+      "description": "Una plataforma de comercio electrónico con todas las funciones, un CMS personalizado, integración de pasarela de pago y una interfaz de usuario receptiva."
+    },
+    "chat": {
+      "name": "Aplicación de Chat en Tiempo Real",
+      "description": "Una aplicación de chat en tiempo real que utiliza WebSockets, permitiendo a los usuarios unirse a salas y comunicarse al instante."
+    },
+    "management": {
+      "name": "Herramienta de Gestión de Proyectos",
+      "description": "Una herramienta de gestión de proyectos estilo Kanban con funcionalidad de arrastrar y soltar, autenticación de usuarios y funciones de colaboración en equipo."
+    }
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "description": "Soy una apasionada desarrolladora full-stack con un don para crear aplicaciones web dinámicas y fáciles de usar. Con una sólida base en tecnologías tanto de front-end como de back-end, disfruto dando vida a las ideas, desde el concepto hasta el despliegue. Siempre estoy ansiosa por aprender nuevas tecnologías y asumir proyectos desafiantes.",
+    "experienceLabel": "Experiencia",
+    "experienceValue": "1+ Años",
+    "projectsLabel": "Proyectos",
+    "projectsValue": "10+ Completados"
+  },
+  "skills": {
+    "title": "Mis Habilidades",
+    "description": "Un vistazo a las tecnologías y herramientas en las que destaco."
+  },
+  "contact": {
+    "title": "Ponte en Contacto",
+    "description": "¿Tienes un proyecto en mente o simplemente quieres saludar? Rellena el formulario de abajo.",
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Tu Nombre",
+    "emailLabel": "Correo Electrónico",
+    "emailPlaceholder": "tu@email.com",
+    "messageLabel": "Mensaje",
+    "messagePlaceholder": "Tu mensaje...",
+    "button": "Enviar Mensaje",
+    "toast": {
+      "successTitle": "¡Éxito!",
+      "successDescription": "¡Gracias por tu mensaje! Me pondré en contacto contigo pronto.",
+      "errorTitle": "Error",
+      "errorDescription": "Por favor, corrige los errores e inténtalo de nuevo."
+    },
+    "validation": {
+      "nameRequired": "El nombre debe tener al menos 2 caracteres.",
+      "emailInvalid": "Por favor, introduce una dirección de correo electrónico válida.",
+      "messageTooShort": "El mensaje debe tener al menos 10 caracteres.",
+      "fixErrors": "Por favor, corrige los errores e inténtalo de nuevo."
+    }
+  },
+  "footer": {
+    "copyright": "Milagros Tongo. Todos los derechos reservados."
   }
 }

@@ -8,14 +8,13 @@ import {
   Type,
   Github,
   Linkedin,
-  Twitter,
+  Instagram,
 } from 'lucide-react';
 
 export const projects = [
   {
-    name: 'E-commerce Platform',
-    description:
-      'A full-featured e-commerce platform with a custom CMS, payment gateway integration, and a responsive user interface.',
+    name: 'projects.ecommerce.name',
+    description: 'projects.ecommerce.description',
     techStack: [
       'Next.js',
       'React',
@@ -29,18 +28,16 @@ export const projects = [
     image: 'project-1',
   },
   {
-    name: 'Real-time Chat Application',
-    description:
-      'A real-time chat application using WebSockets, allowing users to join rooms and communicate instantly.',
+    name: 'projects.chat.name',
+    description: 'projects.chat.description',
     techStack: ['React', 'Node.js', 'Express', 'Socket.IO', 'MongoDB'],
     liveDemoUrl: '#',
     repositoryUrl: '#',
     image: 'project-2',
   },
   {
-    name: 'Project Management Tool',
-    description:
-      'A Kanban-style project management tool with drag-and-drop functionality, user authentication, and team collaboration features.',
+    name: 'projects.management.name',
+    description: 'projects.management.description',
     techStack: ['Vue.js', 'Firebase', 'Vuetify'],
     liveDemoUrl: '#',
     repositoryUrl: '#',
@@ -62,7 +59,7 @@ export const skills = [
 export const socialLinks = [
   { href: '#', icon: Github, label: 'GitHub' },
   { href: '#', icon: Linkedin, label: 'LinkedIn' },
-  { href: '#', icon: Twitter, label: 'Twitter' },
+  { href: '#', icon: Instagram, label: 'Instagram' },
 ];
 
 export const navLinks = [
