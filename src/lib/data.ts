@@ -9,6 +9,9 @@ import {
   Github,
   Linkedin,
   Instagram,
+  Smartphone,
+  Layers,
+  Leaf,
 } from 'lucide-react';
 
 export const projects = [
@@ -46,13 +49,13 @@ export const projects = [
 
 export const skills = [
   { name: 'JavaScript', icon: CodeXml },
-  { name: 'TypeScript', icon: Type },
-  { name: 'React / Next.js', icon: CodeXml },
-  { name: 'Node.js', icon: Server },
-  { name: 'SQL / NoSQL', icon: Database },
-  { name: 'GraphQL / REST', icon: Combine },
-  { name: 'Tailwind CSS', icon: Wind },
-  { name: 'Git & GitHub', icon: GitMerge },
+  { name: 'React', icon: CodeXml },
+  { name: 'Python', icon: CodeXml },
+  { name: 'Java', icon: CodeXml },
+  { name: '.NET', icon: Server },
+  { name: 'Flutter', icon: Smartphone },
+  { name: 'Spring', icon: Leaf },
+  { name: 'SQL & NoSQL', icon: Database },
 ];
 
 export const socialLinks = [
