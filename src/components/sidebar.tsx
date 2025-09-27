@@ -85,12 +85,12 @@ export function Sidebar() {
 
         <div className="flex justify-center gap-2 border-t pt-4">
           <Button asChild variant="outline" size="icon">
-            <a href="mailto:tu.email@gmail.com" aria-label="Email">
+            <a href="mailto:milytongo@gmail.com" aria-label="Email">
               <Mail className="h-5 w-5" />
             </a>
           </Button>
           <Button asChild variant="outline" size="icon">
-            <a href="tel:+123456789" aria-label="Phone">
+            <a href="tel:+51928358419" aria-label="Phone">
               <Phone className="h-5 w-5" />
             </a>
           </Button>
