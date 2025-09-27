@@ -23,12 +23,12 @@ export function Sidebar() {
   };
 
   return (
-    <div className="hidden lg:block p-4 sticky top-0 h-screen">
+    <div className="hidden lg:block p-4 sticky top-0 h-dvh">
       <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full m-4">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
-            <h1 className="text-2xl font-bold font-headline">Milagros Tongo</h1>
+            <h1 className="text-2xl font-bold font-headline">{t('sidebar.name')}</h1>
             </div>
             <div className="flex items-center gap-2">
                 <ThemeToggle />
@@ -62,14 +62,14 @@ export function Sidebar() {
         <div className="text-center space-y-1">
             <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <Briefcase className='w-4 h-4' /> Full Stack Developer
+                <Briefcase className='w-4 h-4' /> {t('sidebar.jobTitle')}
             </p>
         </div>
 
         <div className="text-center space-y-1">
             <p className="text-sm text-muted-foreground">{t('sidebar.basedIn')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <MapPin className='w-4 h-4' /> Lima, Perú
+                <MapPin className='w-4 h-4' /> {t('sidebar.location')}
             </p>
         </div>
 

@@ -18,7 +18,7 @@ export function HeroSection() {
           </h1>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Button asChild size="lg" className="group">
-              <Link href="#projects">{t('hero.myWorks')} <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
+              <Link href="#portfolio">{t('hero.myWorks')} <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
             </Button>
             <Button asChild size="lg" variant="outline">
               <a href="/cv-milagros-tongo-alejandro.pdf" download>{t('hero.downloadCV')} <Download className="ml-2 h-5 w-5" /></a>

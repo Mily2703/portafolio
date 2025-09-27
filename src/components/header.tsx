@@ -45,7 +45,7 @@ export function Header() {
           <ThemeToggle />
         </nav>
         <Button asChild size="lg" className="hidden md:flex ml-4">
-          <Link href="#contact">Let's Talk <MessageCircle className="ml-2 h-5 w-5" /></Link>
+          <Link href="#contact">{t('nav.letstalk')} <MessageCircle className="ml-2 h-5 w-5" /></Link>
         </Button>
 
         <div className="md:hidden">
@@ -60,7 +60,7 @@ export function Header() {
                 <div className="flex flex-col gap-4">
                   {navItems}
                    <Button asChild size="lg" className="mt-4">
-                    <Link href="#contact">Let's Talk <MessageCircle className="ml-2 h-5 w-5" /></Link>
+                    <Link href="#contact">{t('nav.letstalk')} <MessageCircle className="ml-2 h-5 w-5" /></Link>
                   </Button>
                   <div className="flex justify-center mt-4">
                     <ThemeToggle />

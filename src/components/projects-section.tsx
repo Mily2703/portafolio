@@ -21,6 +21,7 @@ import {
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import Autoplay from 'embla-carousel-autoplay';
 
 export function ProjectsSection() {
     const { ref, controls } = useScrollAnimation();
@@ -49,6 +50,7 @@ export function ProjectsSection() {
           </p>
         </div>
         <Carousel
+          plugins={[Autoplay({ delay: 3000, stopOnInteraction: true })]}
           opts={{
             align: 'start',
             loop: true,
