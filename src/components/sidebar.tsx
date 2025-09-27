@@ -13,7 +13,6 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { useTranslation } from 'react-i18next';
-import { Separator } from './ui/separator';
 
 export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
@@ -47,34 +46,45 @@ export function Sidebar() {
             </div>
         </div>
 
-        <div className="space-y-4">
-            <div className="flex justify-center">
-                {avatarImage && (
-                <Image
-                    src={avatarImage.imageUrl}
-                    alt={avatarImage.description}
-                    data-ai-hint={avatarImage.imageHint}
-                    width={180}
-                    height={180}
-                    className="rounded-2xl object-cover shadow-lg"
-                />
-                )}
-            </div>
+        <div className="flex justify-center">
+            {avatarImage && (
+            <Image
+                src={avatarImage.imageUrl}
+                alt={avatarImage.description}
+                data-ai-hint={avatarImage.imageHint}
+                width={200}
+                height={200}
+                className="rounded-2xl object-cover shadow-lg"
+            />
+            )}
+        </div>
 
-            <div className="text-center space-y-1">
+        <div className="text-center space-y-4">
+            <div className='space-y-1'>
+                <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
                 <p className="font-medium text-lg flex items-center justify-center gap-2">
                     <Briefcase className='w-4 h-4' /> {t('sidebar.jobTitle')}
                 </p>
-                <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
-                <p className="text-sm text-muted-foreground flex items-center justify-center gap-2">
+            </div>
+            <div className='space-y-1'>
+                <p className="text-sm text-muted-foreground">{t('sidebar.basedIn')}</p>
+                <p className="font-medium text-lg flex items-center justify-center gap-2">
                     <MapPin className='w-4 h-4' /> {t('sidebar.location')}
                 </p>
             </div>
         </div>
 
-        <Separator />
-
-        <div className="space-y-3 text-sm">
+        <div className="flex justify-center gap-2">
+            {socialLinks.map((link) => (
+            <Button asChild key={link.href} variant="outline" size="icon">
+                <Link href={link.href} target="_blank" rel="noopener noreferrer">
+                <link.icon className="h-5 w-5" />
+                </Link>
+            </Button>
+            ))}
+        </div>
+        
+        <div className="space-y-3 text-sm flex flex-col items-center">
              <a href="mailto:milytongo@gmail.com" className="group flex items-center gap-3 transition-colors hover:text-primary">
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
                     <Mail className="h-5 w-5 text-primary/80 transition-colors group-hover:text-primary" />
@@ -89,16 +99,6 @@ export function Sidebar() {
             </a>
         </div>
         
-        <div className="flex justify-center gap-2">
-            {socialLinks.map((link) => (
-            <Button asChild key={link.href} variant="outline" size="icon">
-                <Link href={link.href} target="_blank" rel="noopener noreferrer">
-                <link.icon className="h-5 w-5" />
-                </Link>
-            </Button>
-            ))}
-        </div>
-
         <div className="!mt-auto">
             <Button asChild size="lg" className="w-full">
                 <Link href="#contact">{t('sidebar.letsWorkTogether')}</Link>
