@@ -24,8 +24,8 @@ export function Sidebar() {
   };
 
   return (
-    <div className="hidden h-screen p-4 lg:block sticky top-0">
-      <aside className="m-4 flex h-full w-80 flex-col space-y-8 rounded-2xl border border-border/50 bg-card/50 p-8 backdrop-blur-sm">
+    <div className="hidden lg:block p-4 sticky top-0 h-screen">
+      <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />

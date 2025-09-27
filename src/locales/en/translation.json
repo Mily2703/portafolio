@@ -36,6 +36,10 @@
     "finbalance": {
       "name": "Finbalance",
       "description": "Personal financial management web app with dynamic graphs."
+    },
+    "gwm": {
+      "name": "GrowWithMe",
+      "description": "IoT web app that digitizes agricultural monitoring to improve decisions and performance."
     }
   },
   "about": {

@@ -36,6 +36,10 @@
     "finbalance": {
       "name": "Finbalance",
       "description": "Aplicación web de gestión financiera personal con grafico dinámicos."
+    },
+    "gwm": {
+      "name": "GrowWithMe",
+      "description": "Aplicación web IoT que digitaliza el monitoreo agrícola para mejorar decisiones y rendimiento"
     }
   },
   "about": {

@@ -2,18 +2,24 @@
   "placeholderImages": [
     {
       "id": "project-1",
+      "description": "IoT web app that digitizes agricultural monitoring to improve decisions and performance.",
+      "imageUrl": "/GWM.png",
+      "imageHint": "web design"
+    },
+    {
+      "id": "project-2",
       "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time.",
       "imageUrl": "/PeaceApp.png",
       "imageHint": "web design"
     },
     {
-      "id": "project-2",
+      "id": "project-3",
       "description": "Landing page for an eco-friendly app that rewards recycling. The design is clean, responsive, and action-oriented: find collection points, complete challenges, and earn sustainable rewards.",
       "imageUrl": "/Recipremia.png",
       "imageHint": "communication technology"
     },
     {
-      "id": "project-3",
+      "id": "project-4",
       "description": "Abstract representation of a project management tool",
       "imageUrl": "/Finbalance.png",
       "imageHint": "organization productivity"
