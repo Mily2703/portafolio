@@ -13,15 +13,27 @@ export function HeroSection() {
   return (
     <section id="home" className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40">
       <div className="container relative z-10 mx-auto px-4 md:px-6">
-        <div className="flex items-center justify-center gap-12">
-            <div className="max-w-3xl text-center">
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-12 text-center lg:text-left">
+             {avatarImage && (
+                <div className="lg:hidden">
+                    <Image
+                        src={avatarImage.imageUrl}
+                        alt={avatarImage.description}
+                        data-ai-hint={avatarImage.imageHint}
+                        width={180}
+                        height={180}
+                        className="rounded-full object-cover shadow-2xl aspect-square"
+                    />
+                </div>
+            )}
+            <div className="max-w-3xl">
                 <p className="text-lg text-primary font-medium">{t('hero.greeting')}</p>
                 <h1 className="font-headline text-5xl font-bold tracking-tighter text-foreground sm:text-6xl md:text-7xl lg:text-8xl">
                     {t('hero.title')}
                     <br />
                     {t('hero.subtitle')}
                 </h1>
-                <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+                <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
                     <Button asChild size="lg" className="group">
                     <Link href="#portfolio">{t('hero.myWorks')} <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
                     </Button>
@@ -30,18 +42,6 @@ export function HeroSection() {
                     </Button>
                 </div>
             </div>
-             {avatarImage && (
-                <div className="hidden lg:block">
-                    <Image
-                        src={avatarImage.imageUrl}
-                        alt={avatarImage.description}
-                        data-ai-hint={avatarImage.imageHint}
-                        width={250}
-                        height={250}
-                        className="rounded-full object-cover shadow-2xl aspect-square"
-                    />
-                </div>
-            )}
         </div>
       </div>
        <div className="absolute inset-0 -z-10">
