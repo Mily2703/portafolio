@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase, Globe, Instagram } from 'lucide-react';
+import { Cat, MapPin, Briefcase, Globe, Instagram, Mail, Phone } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
 import {
   DropdownMenu,
@@ -81,6 +81,19 @@ export function Sidebar() {
                 </Link>
             </Button>
             ))}
+        </div>
+
+        <div className="flex justify-center gap-2 border-t pt-4">
+          <Button asChild variant="outline" size="icon">
+            <a href="mailto:tu.email@gmail.com" aria-label="Email">
+              <Mail className="h-5 w-5" />
+            </a>
+          </Button>
+          <Button asChild variant="outline" size="icon">
+            <a href="tel:+123456789" aria-label="Phone">
+              <Phone className="h-5 w-5" />
+            </a>
+          </Button>
         </div>
         
         <div className="!mt-auto">

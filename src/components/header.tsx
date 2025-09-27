@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, MessageCircle, Mail, Phone } from 'lucide-react';
+import { Menu, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
@@ -41,16 +41,6 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-end px-4 md:px-6">
         <nav className="hidden items-center gap-2 rounded-lg border bg-card/80 backdrop-blur-sm p-1 md:flex">
-          <Button asChild variant="ghost">
-            <a href="mailto:tu.email@gmail.com" className="text-muted-foreground">
-              <Mail className="h-5 w-5" />
-            </a>
-          </Button>
-          <Button asChild variant="ghost">
-            <a href="tel:+123456789" className="text-muted-foreground">
-              <Phone className="h-5 w-5" />
-            </a>
-          </Button>
           {navItems}
           <ThemeToggle />
         </nav>
@@ -73,12 +63,6 @@ export function Header() {
                     <Link href="#contact">{t('nav.letstalk')} <MessageCircle className="ml-2 h-5 w-5" /></Link>
                   </Button>
                   <div className="flex justify-center items-center gap-4 mt-4">
-                    <a href="mailto:tu.email@gmail.com" className="text-muted-foreground">
-                        <Mail className="h-6 w-6" />
-                    </a>
-                    <a href="tel:+123456789" className="text-muted-foreground">
-                        <Phone className="h-6 w-6" />
-                    </a>
                     <ThemeToggle />
                   </div>
                 </div>
