@@ -65,7 +65,7 @@ export function ProjectsSection() {
               return (
                 <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3 pl-4">
                   <Link
-                    href={project.repositoryUrl}
+                    href={project.liveDemoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
