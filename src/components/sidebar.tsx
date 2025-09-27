@@ -28,7 +28,7 @@ export function Sidebar() {
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
             <Cat className="h-8 w-8 text-primary" />
-            <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
+            <h1 className="text-2xl font-bold font-headline">Milagros Tongo</h1>
             </div>
             <div className="flex items-center gap-2">
                 <ThemeToggle />
@@ -62,14 +62,14 @@ export function Sidebar() {
         <div className="text-center space-y-1">
             <p className="text-sm text-muted-foreground">{t('sidebar.specialization')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <Briefcase className='w-4 h-4' /> UI/UX designer and frontend developer
+                <Briefcase className='w-4 h-4' /> Full Stack Developer
             </p>
         </div>
 
         <div className="text-center space-y-1">
             <p className="text-sm text-muted-foreground">{t('sidebar.basedIn')}</p>
             <p className="font-medium text-lg flex items-center justify-center gap-2">
-                <MapPin className='w-4 h-4' /> Odessa, Ukraine
+                <MapPin className='w-4 h-4' /> Lima, Perú
             </p>
         </div>
 
