@@ -10,57 +10,59 @@ export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
 
   return (
-    <aside className="hidden lg:flex flex-col w-80 bg-card/50 backdrop-blur-sm border-r border-border/50 p-8 space-y-8 sticky top-0 h-screen">
-      <div className="flex items-center justify-between">
-        <div className='flex items-center gap-3'>
-          <Cat className="h-8 w-8 text-primary" />
-          <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
+    <div className="hidden lg:block p-4 sticky top-0 h-screen">
+        <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-8 space-y-8 rounded-2xl h-full">
+        <div className="flex items-center justify-between">
+            <div className='flex items-center gap-3'>
+            <Cat className="h-8 w-8 text-primary" />
+            <h1 className="text-2xl font-bold font-headline">Alex Walker</h1>
+            </div>
+            <ThemeToggle />
         </div>
-        <ThemeToggle />
-      </div>
 
-      <div className="flex justify-center">
-        {avatarImage && (
-          <Image
-            src={avatarImage.imageUrl}
-            alt={avatarImage.description}
-            data-ai-hint={avatarImage.imageHint}
-            width={200}
-            height={200}
-            className="rounded-2xl object-cover shadow-lg"
-          />
-        )}
-      </div>
+        <div className="flex justify-center">
+            {avatarImage && (
+            <Image
+                src={avatarImage.imageUrl}
+                alt={avatarImage.description}
+                data-ai-hint={avatarImage.imageHint}
+                width={200}
+                height={200}
+                className="rounded-2xl object-cover shadow-lg"
+            />
+            )}
+        </div>
 
-      <div className="text-center space-y-1">
-        <p className="text-sm text-muted-foreground">Specialization:</p>
-        <p className="font-medium text-lg flex items-center justify-center gap-2">
-            <Briefcase className='w-4 h-4' /> UI/UX designer and frontend developer
-        </p>
-      </div>
+        <div className="text-center space-y-1">
+            <p className="text-sm text-muted-foreground">Specialization:</p>
+            <p className="font-medium text-lg flex items-center justify-center gap-2">
+                <Briefcase className='w-4 h-4' /> UI/UX designer and frontend developer
+            </p>
+        </div>
 
-       <div className="text-center space-y-1">
-        <p className="text-sm text-muted-foreground">Based in:</p>
-        <p className="font-medium text-lg flex items-center justify-center gap-2">
-            <MapPin className='w-4 h-4' /> Odessa, Ukraine
-        </p>
-      </div>
+        <div className="text-center space-y-1">
+            <p className="text-sm text-muted-foreground">Based in:</p>
+            <p className="font-medium text-lg flex items-center justify-center gap-2">
+                <MapPin className='w-4 h-4' /> Odessa, Ukraine
+            </p>
+        </div>
 
-      <div className="flex justify-center gap-2">
-        {socialLinks.map((link) => (
-          <Button asChild key={link.href} variant="outline" size="icon">
-            <Link href={link.href} target="_blank" rel="noopener noreferrer">
-              <link.icon className="h-5 w-5" />
-            </Link>
-          </Button>
-        ))}
-      </div>
-      
-      <div className="!mt-auto">
-        <Button asChild size="lg" className="w-full">
-            <Link href="#contact">Let's Work Together</Link>
-        </Button>
-      </div>
-    </aside>
+        <div className="flex justify-center gap-2">
+            {socialLinks.map((link) => (
+            <Button asChild key={link.href} variant="outline" size="icon">
+                <Link href={link.href} target="_blank" rel="noopener noreferrer">
+                <link.icon className="h-5 w-5" />
+                </Link>
+            </Button>
+            ))}
+        </div>
+        
+        <div className="!mt-auto">
+            <Button asChild size="lg" className="w-full">
+                <Link href="#contact">Let's Work Together</Link>
+            </Button>
+        </div>
+        </aside>
+    </div>
   );
 }
