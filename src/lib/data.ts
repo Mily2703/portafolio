@@ -12,6 +12,7 @@ import {
   Smartphone,
   Layers,
   Leaf,
+  DatabaseZap,
 } from 'lucide-react';
 
 export const projects = [
@@ -48,20 +49,24 @@ export const projects = [
 ];
 
 export const skills = [
-  { name: 'JavaScript', icon: CodeXml },
-  { name: 'React', icon: CodeXml },
-  { name: 'Python', icon: CodeXml },
-  { name: 'Java', icon: CodeXml },
-  { name: '.NET', icon: Server },
-  { name: 'Flutter', icon: Smartphone },
-  { name: 'Spring', icon: Leaf },
-  { name: 'SQL & NoSQL', icon: Database },
-];
+    { name: 'JavaScript', icon: CodeXml },
+    { name: 'React', icon: CodeXml },
+    { name: 'Angular', icon: CodeXml },
+    { name: 'Vue.js', icon: CodeXml },
+    { name: 'Python', icon: CodeXml },
+    { name: 'Java', icon: CodeXml },
+    { name: '.NET', icon: Server },
+    { name: 'Spring', icon: Leaf },
+    { name: 'Flutter', icon: Smartphone },
+    { name: 'SQL', icon: Database },
+    { name: 'NoSQL', icon: DatabaseZap },
+    { name: 'Git', icon: GitMerge },
+  ];
 
 export const socialLinks = [
-  { href: 'https://github.com/MilagrosTongo', icon: Github, label: 'GitHub' },
-  { href: 'https://www.linkedin.com/in/milagros-tongo-6693b933b/', icon: Linkedin, label: 'LinkedIn' },
-  { href: 'https://www.instagram.com/mily.u_u/', icon: Instagram, label: 'Instagram' },
+  { href: '#', icon: Github, label: 'GitHub' },
+  { href: '#', icon: Linkedin, label: 'LinkedIn' },
+  { href: '#', icon: Instagram, label: 'Instagram' },
 ];
 
 export const navLinks = [
