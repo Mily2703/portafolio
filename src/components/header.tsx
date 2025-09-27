@@ -60,7 +60,7 @@ export function Header() {
                 <div className="flex flex-col gap-4">
                   {navItems}
                    <Button asChild size="lg" className="mt-4">
-                    <Link href="#contact">{t('nav.letstalk')} <MessageCircle className="ml-2 h-5 w-5" /></Link>
+                    <Link href="#contact" onClick={() => setMenuOpen(false)}>{t('nav.letstalk')} <MessageCircle className="ml-2 h-5 w-5" /></Link>
                   </Button>
                   <div className="flex justify-center items-center gap-4 mt-4">
                     <ThemeToggle />
