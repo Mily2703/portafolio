@@ -13,7 +13,7 @@ export function HeroSection() {
   return (
     <section id="home" className="relative w-full overflow-hidden py-24 md:py-32 lg:py-40">
       <div className="container relative z-10 mx-auto px-4 md:px-6">
-        <div className="flex flex-col lg:flex-row items-center justify-center gap-12 text-center lg:text-left">
+        <div className="flex flex-col items-center justify-center gap-12 text-center">
              {avatarImage && (
                 <div className="lg:hidden">
                     <Image
@@ -33,7 +33,7 @@ export function HeroSection() {
                     <br />
                     {t('hero.subtitle')}
                 </h1>
-                <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+                <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                     <Button asChild size="lg" className="group">
                     <Link href="#portfolio">{t('hero.myWorks')} <ArrowDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" /></Link>
                     </Button>
