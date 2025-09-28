@@ -33,6 +33,7 @@ export async function submitContactForm(prevState: any, formData: FormData) {
   const { name, email, message } = validatedFields.data;
 
   try {
+    /*
     const { data, error } = await resend.emails.send({
       from: 'Portfolio Contact Form <onboarding@resend.dev>',
       to: ['milytongo@gmail.com'], // Your email here
@@ -53,7 +54,9 @@ export async function submitContactForm(prevState: any, formData: FormData) {
         errors: {},
       };
     }
+    */
 
+    // Simulate a successful submission for now
     return {
       message: 'contact.toast.successDescription',
       success: true,
