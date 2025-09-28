@@ -22,7 +22,7 @@ export function HeroSection() {
                         data-ai-hint={avatarImage.imageHint}
                         width={180}
                         height={180}
-                        className="rounded-full object-cover shadow-2xl aspect-square"
+                        className="rounded-2xl object-cover shadow-2xl aspect-square"
                     />
                 </div>
             )}
