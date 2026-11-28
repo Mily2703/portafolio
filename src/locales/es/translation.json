@@ -28,8 +28,8 @@
     "description": "Proyectos personales y académicos: desde automatización de pruebas hasta aplicaciones web completas.",
     "peaceapp": {
       "name": "PeaceApp",
-      "description": "Aplicación web que permite reportar y visualizar incidentes según tu ubicación, ayudándote a tomar decisiones seguras en tiempo real.",
-      "category": "App Web"
+      "category": "Microservicios · Cloud",
+      "description": "Plataforma para reportar y ver incidentes según tu ubicación: mapa con mapa de calor, reportes con evidencia, votos, comentarios y moderación. Backend en microservicios Java/Spring con DDD hexagonal, desplegado en Azure (AKS) con Terraform y Helm, y CI/CD con pruebas, SonarCloud y escaneo de seguridad (Trivy, Gitleaks)."
     },
     "recipremia": {
       "name": "Recipremia",

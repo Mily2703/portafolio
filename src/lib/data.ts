@@ -60,6 +60,13 @@ export const projects: Project[] = [
     },
   },
   {
+    key: 'peaceapp',
+    techStack: ['Vue 3', 'Vite', 'Java 21', 'Spring Boot', 'PostgreSQL', 'Docker', 'Kubernetes (AKS)', 'Azure', 'Terraform', 'Helm', 'GitHub Actions', 'SonarCloud'],
+    demoUrl: 'https://peaceapp.angelanampa.dev',
+    repositoryUrl: 'https://github.com/PeaceApp-UPC-17433',
+    image: 'project-2',
+  },
+  {
     key: 'serenity',
     techStack: ['Java', 'Serenity BDD', 'Cucumber', 'Selenium', 'REST Assured', 'GitHub Actions'],
     repositoryUrl: 'https://github.com/Mily2703/serenity-qa-banca',
@@ -79,12 +86,6 @@ export const projects: Project[] = [
     demoUrl:
       'https://upc-2402-1asi0572-2939-growwithme.github.io/Landing-Page-Grow-With-Me/',
     image: 'project-1',
-  },
-  {
-    key: 'peaceapp',
-    techStack: ['Vue.js', 'JavaScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],
-    demoUrl: 'https://peaceapp-landing-page.netlify.app/',
-    image: 'project-2',
   },
   {
     key: 'recipremia',
@@ -172,7 +173,7 @@ export const skillGroups: SkillGroup[] = [
     icon: Server,
     items: [
       { name: 'Flask', prod: true },
-      { name: 'Spring', icon: IconSpring },
+      { name: 'Spring Boot', icon: IconSpring },
       { name: '.NET', icon: IconDotNet },
       { name: 'Node.js' },
       { name: 'Express' },
@@ -238,6 +239,9 @@ export const skillGroups: SkillGroup[] = [
       { name: 'GitHub Actions' },
       { name: 'Maven' },
       { name: 'Docker' },
+      { name: 'Kubernetes' },
+      { name: 'Terraform' },
+      { name: 'Azure' },
       { name: 'Scrum' },
       { name: 'Claude' },
       { name: 'GitHub Copilot' },
