@@ -66,7 +66,45 @@
   },
   "skills": {
     "title": "My Skills",
-    "description": "Languages, frameworks, data and quality tools I work with."
+    "description": "The technologies I work with, grouped by what I do with them.",
+    "legend": "Used in production at Mibanco",
+    "prodShort": "used in production",
+    "prodCount_one": "{{count}} technology used in production",
+    "prodCount_other": "{{count}} technologies used in production",
+    "items": {
+      "simulation": "Simulation testing",
+      "rootCause": "Root-cause analysis"
+    },
+    "groups": {
+      "languages": {
+        "title": "Languages",
+        "description": "Python and SQL every day at Mibanco; Java, C# and JavaScript in projects and at university."
+      },
+      "backend": {
+        "title": "Backend & APIs",
+        "description": "Server-side applications and REST APIs: an internal web platform with Flask and projects with Spring and .NET."
+      },
+      "frontend": {
+        "title": "Frontend",
+        "description": "Responsive web interfaces with modern component frameworks."
+      },
+      "databases": {
+        "title": "Databases",
+        "description": "Modeling and querying relational and non-relational databases; Oracle (SQL and PL/SQL) in production."
+      },
+      "data": {
+        "title": "Data & automation",
+        "description": "Daily production processes and jobs, and migration of manual processes to Databricks (~40% faster run times)."
+      },
+      "testing": {
+        "title": "Testing & quality",
+        "description": "Web, REST and SOAP test automation with BDD; checks and validations before publishing to production."
+      },
+      "tools": {
+        "title": "Tools & way of working",
+        "description": "Version control, continuous integration, agile methods and generative AI to support development."
+      }
+    }
   },
   "contact": {
     "title": "Get in Touch",

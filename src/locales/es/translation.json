@@ -66,7 +66,45 @@
   },
   "skills": {
     "title": "Mis Habilidades",
-    "description": "Lenguajes, frameworks, datos y herramientas de calidad con los que trabajo."
+    "description": "Las tecnologías con las que trabajo, agrupadas por lo que hago con ellas.",
+    "legend": "Usado en producción en Mibanco",
+    "prodShort": "usado en producción",
+    "prodCount_one": "{{count}} tecnología usada en producción",
+    "prodCount_other": "{{count}} tecnologías usadas en producción",
+    "items": {
+      "simulation": "Pruebas en simulación",
+      "rootCause": "Análisis de causa raíz"
+    },
+    "groups": {
+      "languages": {
+        "title": "Lenguajes",
+        "description": "Python y SQL en el día a día en Mibanco; Java, C# y JavaScript en proyectos y en la universidad."
+      },
+      "backend": {
+        "title": "Backend y APIs",
+        "description": "Aplicaciones del lado del servidor y APIs REST: una plataforma web interna con Flask y proyectos con Spring y .NET."
+      },
+      "frontend": {
+        "title": "Frontend",
+        "description": "Interfaces web responsivas con frameworks modernos de componentes."
+      },
+      "databases": {
+        "title": "Bases de datos",
+        "description": "Modelado y consultas en bases relacionales y no relacionales; Oracle (SQL y PL/SQL) en producción."
+      },
+      "data": {
+        "title": "Datos y automatización",
+        "description": "Procesos y jobs diarios en producción, y migración de procesos manuales a Databricks (~40% menos tiempo de ejecución)."
+      },
+      "testing": {
+        "title": "Pruebas y calidad",
+        "description": "Automatización de pruebas web, REST y SOAP con BDD; controles y validaciones antes de publicar en producción."
+      },
+      "tools": {
+        "title": "Herramientas y forma de trabajo",
+        "description": "Control de versiones, integración continua, metodologías ágiles e IA generativa como apoyo en el desarrollo."
+      }
+    }
   },
   "contact": {
     "title": "Ponte en Contacto",

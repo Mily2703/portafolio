@@ -1,8 +1,11 @@
+import type { ComponentType, SVGProps } from 'react';
 import {
-  ChartColumn,
+  CodeXml,
+  LayoutTemplate,
+  Server,
+  Workflow,
+  Wrench,
   Database,
-  FlaskConical,
-  Layers,
   TestTube,
   Github,
   Linkedin,
@@ -64,25 +67,6 @@ export const projects: Project[] = [
   },
 ];
 
-export const skills = [
-  { name: 'Java', icon: IconJava },
-  { name: 'Python', icon: IconPython },
-  { name: 'C# / .NET', icon: IconDotNet },
-  { name: 'JavaScript', icon: IconJavascript },
-  { name: 'SQL · PL/SQL (Oracle)', icon: Database },
-  { name: 'Spring', icon: IconSpring },
-  { name: 'Flask', icon: FlaskConical },
-  { name: 'React', icon: IconReact },
-  { name: 'Angular', icon: IconAngular },
-  { name: 'Vue.js', icon: IconVue },
-  { name: 'Databricks', icon: Layers },
-  { name: 'pandas · Spark SQL', icon: ChartColumn },
-  { name: 'PostgreSQL · MySQL', icon: IconMySQL },
-  { name: 'MongoDB', icon: IconMongoDB },
-  { name: 'Serenity BDD · Selenium', icon: TestTube },
-  { name: 'Git · GitHub Actions', icon: IconGit },
-];
-
 export const socialLinks = [
   { href: 'https://github.com/MilagrosTongo', icon: Github, label: 'GitHub' },
   {
@@ -118,4 +102,103 @@ export type TimelineItem = {
 export const timeline: TimelineItem[] = [
   { key: 'mibanco', type: 'work', highlights: 4, featured: 2 },
   { key: 'upc', type: 'education', highlights: 2 },
+];
+
+export type SkillItem = {
+  name: string;
+  icon?: ComponentType<SVGProps<SVGSVGElement>>;
+  /** Used in production at Mibanco (per CV) */
+  prod?: boolean;
+};
+
+export type SkillGroup = {
+  key: string;
+  icon: ComponentType<SVGProps<SVGSVGElement>>;
+  wide?: boolean;
+  items: SkillItem[];
+};
+
+// Titles and descriptions live in locales/*/translation.json under skills.groups.<key>
+export const skillGroups: SkillGroup[] = [
+  {
+    key: 'languages',
+    icon: CodeXml,
+    items: [
+      { name: 'Python', icon: IconPython, prod: true },
+      { name: 'SQL', prod: true },
+      { name: 'PL/SQL', prod: true },
+      { name: 'Java', icon: IconJava },
+      { name: 'C#', icon: IconDotNet },
+      { name: 'JavaScript', icon: IconJavascript, prod: true },
+      { name: 'HTML', prod: true },
+      { name: 'CSS', prod: true },
+    ],
+  },
+  {
+    key: 'backend',
+    icon: Server,
+    items: [
+      { name: 'Flask', prod: true },
+      { name: 'Spring', icon: IconSpring },
+      { name: '.NET', icon: IconDotNet },
+      { name: 'APIs REST' },
+      { name: 'JSON' },
+    ],
+  },
+  {
+    key: 'frontend',
+    icon: LayoutTemplate,
+    items: [
+      { name: 'React', icon: IconReact },
+      { name: 'Angular', icon: IconAngular },
+      { name: 'Vue.js', icon: IconVue },
+      { name: 'Tailwind CSS' },
+    ],
+  },
+  {
+    key: 'databases',
+    icon: Database,
+    items: [
+      { name: 'Oracle', prod: true },
+      { name: 'PostgreSQL' },
+      { name: 'MySQL', icon: IconMySQL },
+      { name: 'MongoDB', icon: IconMongoDB },
+    ],
+  },
+  {
+    key: 'data',
+    icon: Workflow,
+    items: [
+      { name: 'Databricks Jobs', prod: true },
+      { name: 'Databricks Dashboards', prod: true },
+      { name: 'Spark SQL', prod: true },
+      { name: 'pandas', prod: true },
+    ],
+  },
+  {
+    key: 'testing',
+    icon: TestTube,
+    items: [
+      { name: 'Serenity BDD' },
+      { name: 'Cucumber' },
+      { name: 'Selenium' },
+      { name: 'REST Assured' },
+      { name: 'skills.items.simulation', prod: true },
+      { name: 'skills.items.rootCause', prod: true },
+    ],
+  },
+  {
+    key: 'tools',
+    icon: Wrench,
+    wide: true,
+    items: [
+      { name: 'Git', icon: IconGit },
+      { name: 'GitHub' },
+      { name: 'GitHub Actions' },
+      { name: 'Maven' },
+      { name: 'Scrum' },
+      { name: 'Claude' },
+      { name: 'GitHub Copilot' },
+    ],
+  },
 ];
