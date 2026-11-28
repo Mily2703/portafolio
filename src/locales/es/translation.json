@@ -13,7 +13,8 @@
     "aboutme": "Sobre Mí",
     "skills": "Habilidades",
     "contact": "Contacto",
-    "letstalk": "Hablemos"
+    "letstalk": "Hablemos",
+    "journey": "Trayectoria"
   },
   "hero": {
     "greeting": "¡Conozcámonos!",
@@ -27,20 +28,26 @@
     "description": "Estos son algunos de los proyectos en los que he trabajado. Siéntete libre de explorarlos.",
     "peaceapp": {
       "name": "PeaceApp",
-      "description": "Aplicación web que permite reportar y visualizar incidentes según tu ubicación, ayudándote a tomar decisiones seguras en tiempo real."
+      "description": "Aplicación web que permite reportar y visualizar incidentes según tu ubicación, ayudándote a tomar decisiones seguras en tiempo real.",
+      "category": "App Web"
     },
     "recipremia": {
       "name": "Recipremia",
-      "description": "Landing page para una app ecológica que premia el reciclaje. El diseño es limpio, responsivo."
+      "description": "Landing page para una app ecológica que premia el reciclaje: encuentra puntos de acopio, completa retos y gana recompensas sostenibles.",
+      "category": "Landing Page"
     },
     "finbalance": {
       "name": "Finbalance",
-      "description": "Aplicación web de gestión financiera personal con grafico dinámicos."
+      "description": "Aplicación web de gestión financiera personal con gráficos dinámicos.",
+      "category": "Fintech · App Web"
     },
     "gwm": {
       "name": "GrowWithMe",
-      "description": "Aplicación web IoT que digitaliza el monitoreo agrícola para mejorar decisiones y rendimiento"
-    }
+      "description": "Aplicación web IoT que digitaliza el monitoreo agrícola para mejorar decisiones y rendimiento.",
+      "category": "IoT · App Web"
+    },
+    "demo": "Ver demo",
+    "code": "Código"
   },
   "about": {
     "title": "Sobre Mí",
@@ -68,7 +75,7 @@
       "successTitle": "¡Éxito!",
       "successDescription": "¡Gracias por tu mensaje! Me pondré en contacto contigo pronto.",
       "errorTitle": "Error",
-      "errorDescription": "Por favor, corrige los errores e inténtalo de nuevo."
+      "errorDescription": "No se pudo enviar tu mensaje. Inténtalo de nuevo o escríbeme directamente por correo."
     },
     "validation": {
       "nameRequired": "El nombre debe tener al menos 2 caracteres.",
@@ -79,5 +86,63 @@
   },
   "footer": {
     "copyright": "Milagros Tongo. Todos los derechos reservados."
+  },
+  "journey": {
+    "title": "Mi Trayectoria",
+    "description": "Mi formación y experiencia hasta ahora.",
+    "education": "Educación",
+    "work": "Experiencia",
+    "items": {
+      "upc": {
+        "title": "Ingeniería de Software (8vo ciclo)",
+        "place": "Universidad Peruana de Ciencias Aplicadas (UPC) · Lima, Perú",
+        "date": "Mar 2022 – Presente",
+        "highlights": [
+          "Miembro del Cuadro de Honor en diversas ocasiones (décimo, quinto y tercio superior).",
+          "Proyectos en equipo con Scrum: desarrollo web, móvil e IoT."
+        ]
+      },
+      "tailoy": {
+        "title": "Cajera y Ventas",
+        "place": "Tailoy · Lima, Perú",
+        "date": "Dic 2024 – Abr 2025",
+        "highlights": [
+          "Gestioné con alta precisión y responsabilidad la atención al cliente y las transacciones en caja.",
+          "Alcancé objetivos diarios y semanales en el área de ventas.",
+          "Desarrollé habilidades de comunicación, organización y manejo de la presión."
+        ]
+      }
+    },
+    "softSkillsTitle": "Habilidades blandas",
+    "softSkills": {
+      "communication": "Comunicación clara",
+      "teamwork": "Trabajo en equipo",
+      "adaptability": "Adaptabilidad",
+      "proactivity": "Proactividad",
+      "empathy": "Empatía"
+    },
+    "languagesTitle": "Idiomas",
+    "languages": {
+      "spanish": "Español",
+      "english": "Inglés",
+      "native": "Nativo",
+      "intermediate": "Intermedio"
+    },
+    "availability": "Disponible para prácticas preprofesionales y proyectos de innovación tecnológica."
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "a11y": {
+    "changeLanguage": "Cambiar idioma",
+    "toggleTheme": "Cambiar tema",
+    "mainNav": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "avatarAlt": "Retrato ilustrado de Milagros Tongo",
+    "projectScreenshot": "Captura de {{name}}",
+    "previous": "Proyecto anterior",
+    "next": "Proyecto siguiente"
   }
 }

@@ -1,12 +1,48 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
+import { siteUrl } from '@/lib/site';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { ThemeProvider } from '@/components/theme-provider';
 import { I18nProvider } from '@/components/i18n-provider';
 
+const description =
+  'Portafolio de Milagros Tongo, desarrolladora Full Stack y estudiante de Ingeniería de Software en la UPC (Lima, Perú). Proyectos con Angular, Vue, React, Spring y más.';
+
 export const metadata: Metadata = {
-  title: 'Milagros Tongo',
-  description: 'Creative portfolio for a full-stack developer.',
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: 'Milagros Tongo · Full Stack Developer',
+    template: '%s · Milagros Tongo',
+  },
+  description,
+  keywords: ['Milagros Tongo', 'Full Stack Developer', 'Desarrolladora Full Stack', 'Portafolio', 'Ingeniería de Software', 'UPC', 'Lima', 'Perú'],
+  authors: [{ name: 'Milagros Tongo' }],
+  creator: 'Milagros Tongo',
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    url: '/',
+    title: 'Milagros Tongo · Full Stack Developer',
+    description,
+    siteName: 'Milagros Tongo',
+    locale: 'es_PE',
+    alternateLocale: ['en_US'],
+    images: [{ url: '/yop-spider-verse.png', alt: 'Milagros Tongo' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Milagros Tongo · Full Stack Developer',
+    description,
+    images: ['/yop-spider-verse.png'],
+  },
+  robots: { index: true, follow: true },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: dark)', color: '#09090b' },
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+  ],
 };
 
 export default function RootLayout({
@@ -30,6 +66,12 @@ export default function RootLayout({
         <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 style=%22fill:%23F4B4D4;%22>M</text></svg>" />
       </head>
       <body className="font-body antialiased">
+        <a
+          href="#home"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+        >
+          Skip to content
+        </a>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

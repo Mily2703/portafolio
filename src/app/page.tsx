@@ -6,6 +6,7 @@ import { ProjectsSection } from '@/components/projects-section';
 import { ContactSection } from '@/components/contact-section';
 import { Footer } from '@/components/footer';
 import { Sidebar } from '@/components/sidebar';
+import { JourneySection } from '@/components/journey-section';
 import { SkillsSection } from '@/components/skills-section';
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
           <HeroSection />
           <ProjectsSection />
           <AboutSection />
+          <JourneySection />
           <SkillsSection />
           <ContactSection />
         </main>

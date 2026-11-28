@@ -55,9 +55,9 @@ export function SkillsSection() {
               variants={itemVariants}
             >
               <div className="relative flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
-                <skill.icon className="h-8 w-8 text-primary transition-all duration-300 group-hover:rotate-12" />
+                <skill.icon aria-hidden className="h-8 w-8 text-primary transition-all duration-300 group-hover:rotate-12" />
               </div>
-              <span className="font-medium text-sm transition-colors group-hover:text-primary-foreground">
+              <span className="font-medium text-sm transition-colors group-hover:text-primary">
                 {skill.name}
               </span>
             </motion.div>

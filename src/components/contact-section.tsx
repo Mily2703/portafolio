@@ -2,7 +2,7 @@
 
 import { useActionState, useEffect, useRef } from 'react';
 import { useToast } from '@/hooks/use-toast';
-import { submitContactForm } from '@/lib/actions';
+import { submitContactForm, type ContactFormState } from '@/lib/actions';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -14,7 +14,7 @@ import { useFormStatus } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 
 
-const initialState = {
+const initialState: ContactFormState = {
   message: '',
   errors: {},
   success: false,
@@ -61,7 +61,7 @@ export function ContactSection() {
     <motion.section
       ref={ref}
       id="contact"
-      className="w-full py-16 md:py-24 lg:py-32"
+      className="w-full scroll-mt-20 py-16 md:py-24 lg:py-32"
       initial="hidden"
       animate={controls}
       variants={{
@@ -87,7 +87,7 @@ export function ContactSection() {
                   <Input id="name" name="name" placeholder={t('contact.namePlaceholder')} required />
                   {state.errors?.name && (
                     <p className="text-sm text-destructive">
-                      {state.errors.name[0]}
+                      {t(state.errors.name[0])}
                     </p>
                   )}
                 </div>
@@ -102,7 +102,7 @@ export function ContactSection() {
                   />
                   {state.errors?.email && (
                     <p className="text-sm text-destructive">
-                      {state.errors.email[0]}
+                      {t(state.errors.email[0])}
                     </p>
                   )}
                 </div>
@@ -118,7 +118,7 @@ export function ContactSection() {
                 />
                 {state.errors?.message && (
                   <p className="text-sm text-destructive">
-                    {state.errors.message[0]}
+                    {t(state.errors.message[0])}
                   </p>
                 )}
               </div>

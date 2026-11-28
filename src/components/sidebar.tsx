@@ -4,46 +4,27 @@ import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase, Globe, Mail, Phone } from 'lucide-react';
+import { Cat, MapPin, Briefcase, Mail, Phone } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+import { LanguageToggle } from './language-toggle';
 import { useTranslation } from 'react-i18next';
 import { Separator } from './ui/separator';
 
 export function Sidebar() {
   const avatarImage = PlaceHolderImages.find((p) => p.id === 'about-me');
-  const { t, i18n } = useTranslation();
-
-  const changeLanguage = (lng: string) => {
-    i18n.changeLanguage(lng);
-  };
+  const { t } = useTranslation();
 
   return (
     <div className="hidden lg:block p-4 sticky top-0 h-screen">
       <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-6 space-y-6 rounded-2xl h-full">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
-            <Cat className="h-8 w-8 text-primary" />
+            <Cat className="h-8 w-8 text-primary" aria-hidden />
             <h1 className="text-2xl font-bold font-headline">{t('sidebar.name')}</h1>
             </div>
             <div className="flex items-center gap-2">
                 <ThemeToggle />
-                <DropdownMenu>
-                    <DropdownMenuTrigger asChild>
-                    <Button variant="outline" size="icon">
-                        <Globe className="h-5 w-5" />
-                    </Button>
-                    </DropdownMenuTrigger>
-                    <DropdownMenuContent>
-                    <DropdownMenuItem onClick={() => changeLanguage('en')}>English</DropdownMenuItem>
-                    <DropdownMenuItem onClick={() => changeLanguage('es')}>Español</DropdownMenuItem>
-                    </DropdownMenuContent>
-                </DropdownMenu>
+                <LanguageToggle />
             </div>
         </div>
 
@@ -51,7 +32,8 @@ export function Sidebar() {
             {avatarImage && (
             <Image
                 src={avatarImage.imageUrl}
-                alt={avatarImage.description}
+                alt={t('a11y.avatarAlt')}
+                priority
                 data-ai-hint={avatarImage.imageHint}
                 width={200}
                 height={200}
@@ -84,8 +66,8 @@ export function Sidebar() {
         
         <div className="flex justify-center gap-2">
             {socialLinks.map((link) => (
-            <Button asChild key={link.href} variant="outline" size="icon">
-                <Link href={link.href} target="_blank" rel="noopener noreferrer">
+            <Button asChild key={link.href} variant="outline" size="icon" className="transition-colors hover:border-primary/50 hover:text-primary">
+                <Link href={link.href} target="_blank" rel="noopener noreferrer" aria-label={link.label}>
                 <link.icon className="h-5 w-5" />
                 </Link>
             </Button>

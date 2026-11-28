@@ -18,7 +18,8 @@ export function HeroSection() {
                 <div className="lg:hidden">
                     <Image
                         src={avatarImage.imageUrl}
-                        alt={avatarImage.description}
+                        alt={t('a11y.avatarAlt')}
+                        priority
                         data-ai-hint={avatarImage.imageHint}
                         width={180}
                         height={180}

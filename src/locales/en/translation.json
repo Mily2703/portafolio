@@ -13,7 +13,8 @@
     "aboutme": "About Me",
     "skills": "Skills",
     "contact": "Contact",
-    "letstalk": "Let's Talk"
+    "letstalk": "Let's Talk",
+    "journey": "Journey"
   },
   "hero": {
     "greeting": "Let's meet!",
@@ -27,20 +28,26 @@
     "description": "Here are some of the projects I've worked on. Feel free to explore them.",
     "peaceapp": {
       "name": "PeaceApp",
-      "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time."
+      "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time.",
+      "category": "Web App"
     },
     "recipremia": {
       "name": "Recipremia",
-      "description": "Landing page for an eco-friendly app that rewards recycling. The design is clean, responsive."
+      "description": "Landing page for an eco-friendly app that rewards recycling: find collection points, complete challenges and earn sustainable rewards.",
+      "category": "Landing Page"
     },
     "finbalance": {
       "name": "Finbalance",
-      "description": "Personal financial management web app with dynamic graphs."
+      "description": "Personal finance management web app with dynamic charts.",
+      "category": "Fintech · Web App"
     },
     "gwm": {
       "name": "GrowWithMe",
-      "description": "IoT web app that digitizes agricultural monitoring to improve decisions and performance."
-    }
+      "description": "IoT web app that digitizes agricultural monitoring to improve decisions and performance.",
+      "category": "IoT · Web App"
+    },
+    "demo": "Live demo",
+    "code": "Code"
   },
   "about": {
     "title": "About Me",
@@ -68,7 +75,7 @@
       "successTitle": "Success!",
       "successDescription": "Thank you for your message! I will get back to you soon.",
       "errorTitle": "Error",
-      "errorDescription": "Please correct the errors and try again."
+      "errorDescription": "Your message could not be sent. Please try again or write to me directly by email."
     },
     "validation": {
       "nameRequired": "Name must be at least 2 characters.",
@@ -79,5 +86,63 @@
   },
   "footer": {
     "copyright": "Milagros Tongo. All rights reserved."
+  },
+  "journey": {
+    "title": "My Journey",
+    "description": "My education and experience so far.",
+    "education": "Education",
+    "work": "Experience",
+    "items": {
+      "upc": {
+        "title": "Software Engineering (8th term)",
+        "place": "Universidad Peruana de Ciencias Aplicadas (UPC) · Lima, Peru",
+        "date": "Mar 2022 – Present",
+        "highlights": [
+          "Honor Roll member on several occasions (top 10th, 5th and 3rd).",
+          "Team projects with Scrum covering web, mobile and IoT development."
+        ]
+      },
+      "tailoy": {
+        "title": "Cashier & Sales",
+        "place": "Tailoy · Lima, Peru",
+        "date": "Dec 2024 – Apr 2025",
+        "highlights": [
+          "Handled customer service and cash transactions with precision and responsibility.",
+          "Met daily and weekly sales targets.",
+          "Strengthened communication, organization and working under pressure."
+        ]
+      }
+    },
+    "softSkillsTitle": "Soft skills",
+    "softSkills": {
+      "communication": "Clear communication",
+      "teamwork": "Teamwork",
+      "adaptability": "Adaptability",
+      "proactivity": "Proactivity",
+      "empathy": "Empathy"
+    },
+    "languagesTitle": "Languages",
+    "languages": {
+      "spanish": "Spanish",
+      "english": "English",
+      "native": "Native",
+      "intermediate": "Intermediate"
+    },
+    "availability": "Available for pre-professional internships and tech innovation projects."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "a11y": {
+    "changeLanguage": "Change language",
+    "toggleTheme": "Toggle theme",
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "avatarAlt": "Illustrated portrait of Milagros Tongo",
+    "projectScreenshot": "Screenshot of {{name}}",
+    "previous": "Previous project",
+    "next": "Next project"
   }
 }

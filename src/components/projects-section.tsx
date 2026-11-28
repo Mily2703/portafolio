@@ -1,14 +1,15 @@
 'use client';
 import Image from 'next/image';
-import Link from 'next/link';
 import {
   Card,
   CardContent,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
 import { projects } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import {
@@ -22,23 +23,24 @@ import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import Autoplay from 'embla-carousel-autoplay';
+import { ExternalLink, Github } from 'lucide-react';
 
 export function ProjectsSection() {
-    const { ref, controls } = useScrollAnimation();
-    const { t } = useTranslation();
+  const { ref, controls } = useScrollAnimation();
+  const { t } = useTranslation();
 
   return (
     <motion.section
-        ref={ref}
-        id="portfolio"
-        className="w-full py-16 md:py-24 lg:py-32"
-        initial="hidden"
-        animate={controls}
-        variants={{
+      ref={ref}
+      id="portfolio"
+      className="w-full scroll-mt-20 py-16 md:py-24 lg:py-32"
+      initial="hidden"
+      animate={controls}
+      variants={{
         visible: { opacity: 1, y: 0 },
         hidden: { opacity: 0, y: 50 },
-        }}
-        transition={{ duration: 0.5 }}
+      }}
+      transition={{ duration: 0.5 }}
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-12 text-center">
@@ -50,61 +52,76 @@ export function ProjectsSection() {
           </p>
         </div>
         <Carousel
-          plugins={[Autoplay({ delay: 3000, stopOnInteraction: true })]}
-          opts={{
-            align: 'start',
-            loop: true,
-          }}
+          plugins={[Autoplay({ delay: 4000, stopOnInteraction: true, stopOnMouseEnter: true })]}
+          opts={{ align: 'start', loop: true }}
           className="w-full max-w-6xl mx-auto"
         >
           <CarouselContent className="-ml-4">
-            {projects.map((project, index) => {
-              const projectImage = PlaceHolderImages.find(
-                (p) => p.id === project.image
-              );
+            {projects.map((project) => {
+              const projectImage = PlaceHolderImages.find((p) => p.id === project.image);
+              const name = t(`projects.${project.key}.name`);
+              const mainUrl = project.demoUrl ?? project.repositoryUrl;
               return (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3 pl-4">
-                  <Link
-                    href={project.liveDemoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Card className="group h-full overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:shadow-primary/20 bg-card/80 backdrop-blur-sm">
-                      {projectImage && (
-                        <div className="aspect-video overflow-hidden">
-                          <Image
-                            src={projectImage.imageUrl}
-                            alt={project.name}
-                            data-ai-hint={projectImage.imageHint}
-                            width={600}
-                            height={400}
-                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                          />
-                        </div>
+                <CarouselItem key={project.key} className="md:basis-1/2 lg:basis-1/3 pl-4">
+                  <Card className="group flex h-full flex-col overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-primary/50 hover:shadow-primary/20 bg-card/80 backdrop-blur-sm">
+                    {projectImage && (
+                      <a
+                        href={mainUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        tabIndex={-1}
+                        className="relative block aspect-video overflow-hidden"
+                      >
+                        <Image
+                          src={projectImage.imageUrl}
+                          alt={t('a11y.projectScreenshot', { name })}
+                          fill
+                          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                          className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                        />
+                        <span className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-medium text-primary backdrop-blur-sm">
+                          {t(`projects.${project.key}.category`)}
+                        </span>
+                      </a>
+                    )}
+                    <CardHeader>
+                      <CardTitle className="font-headline text-xl group-hover:text-primary transition-colors">
+                        {name}
+                      </CardTitle>
+                      <CardDescription>{t(`projects.${project.key}.description`)}</CardDescription>
+                    </CardHeader>
+                    <CardContent className="flex-1">
+                      <div className="flex flex-wrap gap-2">
+                        {project.techStack.map((tech) => (
+                          <Badge key={tech} variant="secondary">
+                            {tech}
+                          </Badge>
+                        ))}
+                      </div>
+                    </CardContent>
+                    <CardFooter className="gap-2">
+                      {project.demoUrl && (
+                        <Button asChild size="sm" className="flex-1">
+                          <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
+                            {t('projects.demo')} <ExternalLink className="ml-2 h-4 w-4" />
+                          </a>
+                        </Button>
                       )}
-                      <CardHeader>
-                        <CardTitle className="font-headline text-xl group-hover:text-primary transition-colors">
-                          {t(project.name)}
-                        </CardTitle>
-                        <CardDescription>{t(project.description)}</CardDescription>
-                      </CardHeader>
-                      <CardContent>
-                        <div className="flex flex-wrap gap-2">
-                          {project.techStack.map((tech) => (
-                            <Badge key={tech} variant="secondary">
-                              {tech}
-                            </Badge>
-                          ))}
-                        </div>
-                      </CardContent>
-                    </Card>
-                  </Link>
+                      {project.repositoryUrl && (
+                        <Button asChild size="sm" variant="outline" className="flex-1">
+                          <a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer">
+                            {t('projects.code')} <Github className="ml-2 h-4 w-4" />
+                          </a>
+                        </Button>
+                      )}
+                    </CardFooter>
+                  </Card>
                 </CarouselItem>
               );
             })}
           </CarouselContent>
-          <CarouselPrevious className="ml-12" />
-          <CarouselNext className="mr-12" />
+          <CarouselPrevious className="hidden sm:flex ml-12" aria-label={t('a11y.previous')} />
+          <CarouselNext className="hidden sm:flex mr-12" aria-label={t('a11y.next')} />
         </Carousel>
       </div>
     </motion.section>

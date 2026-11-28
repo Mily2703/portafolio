@@ -1,11 +1,4 @@
 import {
-  GitMerge,
-  Smartphone,
-  Leaf,
-  Database,
-  DatabaseZap,
-  Server,
-  CodeXml,
   Github,
   Linkedin,
   Instagram,
@@ -25,38 +18,38 @@ import {
   IconVue,
 } from '@/components/skill-icons';
 
-export const projects = [
+export type Project = {
+  key: string;
+  techStack: string[];
+  demoUrl?: string;
+  repositoryUrl?: string;
+  image: string;
+};
+
+export const projects: Project[] = [
   {
-    name: 'projects.gwm.name',
-    description: 'projects.gwm.description',
+    key: 'gwm',
     techStack: ['Angular', 'Spring', 'PostgreSQL', 'Tailwind CSS'],
-    liveDemoUrl:
+    demoUrl:
       'https://upc-2402-1asi0572-2939-growwithme.github.io/Landing-Page-Grow-With-Me/',
-    repositoryUrl: '#',
     image: 'project-1',
   },
   {
-    name: 'projects.peaceapp.name',
-    description: 'projects.peaceapp.description',
+    key: 'peaceapp',
     techStack: ['Vue.js', 'JavaScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],
-    liveDemoUrl: 'https://peaceapp-landing-page.netlify.app/',
-    repositoryUrl: '#',
+    demoUrl: 'https://peaceapp-landing-page.netlify.app/',
     image: 'project-2',
   },
   {
-    name: 'projects.recipremia.name',
-    description: 'projects.recipremia.description',
+    key: 'recipremia',
     techStack: ['HTML', 'CSS', 'JavaScript'],
-    liveDemoUrl: 'https://milagrostongo.github.io/Recipremia-LandingPage/',
-    repositoryUrl: '#',
+    demoUrl: 'https://milagrostongo.github.io/Recipremia-LandingPage/',
     image: 'project-3',
   },
   {
-    name: 'projects.finbalance.name',
-    description: 'projects.finbalance.description',
+    key: 'finbalance',
     techStack: ['HTML', 'CSS', 'Tailwind CSS', 'Python', 'Django'],
-    liveDemoUrl: 'https://github.com/tf-finanzas-grupo4/finbalance',
-    repositoryUrl: '#',
+    repositoryUrl: 'https://github.com/tf-finanzas-grupo4/finbalance',
     image: 'project-4',
   },
 ];
@@ -91,9 +84,24 @@ export const socialLinks = [
 ];
 
 export const navLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#portfolio', label: 'Portfolio' },
-  { href: '#about', label: 'About Me' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#home', key: 'home' },
+  { href: '#portfolio', key: 'portfolio' },
+  { href: '#about', key: 'aboutme' },
+  { href: '#journey', key: 'journey' },
+  { href: '#skills', key: 'skills' },
+  { href: '#contact', key: 'contact' },
 ];
+
+export type TimelineItem = {
+  key: string;
+  type: 'education' | 'work';
+  highlights: number;
+};
+
+// Text for each item lives in locales/*/translation.json under journey.items.<key>
+export const timeline: TimelineItem[] = [
+  { key: 'upc', type: 'education', highlights: 2 },
+  { key: 'tailoy', type: 'work', highlights: 3 },
+];
+
+export const softSkills = ['communication', 'teamwork', 'adaptability', 'proactivity', 'empathy'];
