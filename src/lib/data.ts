@@ -8,6 +8,7 @@ import {
   Database,
   TestTube,
   Sprout,
+  MapPinned,
   Github,
   Linkedin,
   Instagram,
@@ -64,7 +65,15 @@ export const projects: Project[] = [
     techStack: ['Vue 3', 'Vite', 'Java 21', 'Spring Boot', 'PostgreSQL', 'Docker', 'Kubernetes (AKS)', 'Azure', 'Terraform', 'Helm', 'GitHub Actions', 'SonarCloud'],
     demoUrl: 'https://peaceapp.angelanampa.dev',
     repositoryUrl: 'https://github.com/PeaceApp-UPC-17433',
-    image: 'project-2',
+    cover: {
+      icon: MapPinned,
+      lines: [
+        'peaceapp ▸ microservicios',
+        '  identity · incident · trust ✓',
+        '  mapa + mapa de calor ✓',
+        '  Azure AKS · Terraform · Helm ✓',
+      ],
+    },
   },
   {
     key: 'serenity',

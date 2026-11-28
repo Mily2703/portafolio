@@ -7,12 +7,6 @@
       "imageHint": "web design"
     },
     {
-      "id": "project-2",
-      "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time.",
-      "imageUrl": "/PeaceApp.png",
-      "imageHint": "web design"
-    },
-    {
       "id": "project-3",
       "description": "Landing page for an eco-friendly app that rewards recycling. The design is clean, responsive, and action-oriented: find collection points, complete challenges, and earn sustainable rewards.",
       "imageUrl": "/Recipremia.png",
