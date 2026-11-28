@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { socialLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Cat, MapPin, Briefcase, Mail, Phone } from 'lucide-react';
+import { MapPin, Briefcase, Mail, Phone } from 'lucide-react';
 import { ThemeToggle } from './theme-toggle';
 import { LanguageToggle } from './language-toggle';
 import { useTranslation } from 'react-i18next';
@@ -19,7 +19,6 @@ export function Sidebar() {
       <aside className="flex flex-col w-80 bg-card/50 backdrop-blur-sm border border-border/50 p-6 space-y-6 rounded-2xl h-full">
         <div className="flex items-center justify-between">
             <div className='flex items-center gap-3'>
-            <Cat className="h-8 w-8 text-primary" aria-hidden />
             <h1 className="text-2xl font-bold font-headline">{t('sidebar.name')}</h1>
             </div>
             <div className="flex items-center gap-2">
