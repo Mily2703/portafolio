@@ -52,6 +52,14 @@
       "name": "Serenity QA Banca",
       "category": "QA · Automation",
       "description": "Suite of 12 Cucumber scenarios (written in Spanish) automating banking web flows (sign-up, account opening, transfers) and REST and SOAP services. Found and documented a real defect in transfers; CI with GitHub Actions."
+    },
+    "badges": {
+      "thesis": "Thesis"
+    },
+    "yakuflow": {
+      "name": "YakuFlow",
+      "category": "Thesis · Web + ML",
+      "description": "My thesis at UPC: a web app that guides agronomy students through the 9 steps of a cropping-season project, up to the irrigation network and its report. The calculation module, the 2D/3D simulation and two ML models (a Random Forest for crop recommendation and a surrogate model for design improvement) run in the browser."
     }
   },
   "about": {
@@ -93,7 +101,7 @@
         "description": "Modeling and querying relational and non-relational databases; Oracle (SQL and PL/SQL) in production."
       },
       "data": {
-        "title": "Data & automation",
+        "title": "Data, ML & automation",
         "description": "Daily production processes and jobs, and migration of manual processes to Databricks (~40% faster run times)."
       },
       "testing": {
@@ -144,7 +152,8 @@
         "date": "Mar 2022 – Present",
         "highlights": [
           "Honor Roll member on several occasions (top 10%).",
-          "93.5% of the curriculum completed."
+          "93.5% of the curriculum completed.",
+          "Thesis and paper: YakuFlow, a web application with a Random Forest and a surrogate model for cropping-season project formulation (co-authored)."
         ]
       },
       "mibanco": {

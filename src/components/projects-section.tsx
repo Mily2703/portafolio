@@ -23,7 +23,10 @@ import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import Autoplay from 'embla-carousel-autoplay';
-import { ExternalLink, Github, TestTube } from 'lucide-react';
+import { ExternalLink, Github, GraduationCap } from 'lucide-react';
+import { cn } from '@/lib/utils';
+
+const MAX_TECH = 6;
 
 export function ProjectsSection() {
   const { ref, controls } = useScrollAnimation();
@@ -63,7 +66,18 @@ export function ProjectsSection() {
               const mainUrl = project.demoUrl ?? project.repositoryUrl;
               return (
                 <CarouselItem key={project.key} className="md:basis-1/2 lg:basis-1/3 pl-4">
-                  <Card className="group flex h-full flex-col overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-primary/50 hover:shadow-primary/20 bg-card/80 backdrop-blur-sm">
+                  <Card
+                    className={cn(
+                      'group relative flex h-full flex-col overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-primary/50 hover:shadow-primary/20 bg-card/80 backdrop-blur-sm',
+                      project.featured && 'border-primary/60 shadow-primary/20'
+                    )}
+                  >
+                    {project.featured && (
+                      <span className="absolute right-3 top-3 z-10 inline-flex items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground shadow-[0_0_0.75rem_hsl(var(--primary)/0.6)]">
+                        <GraduationCap className="h-3.5 w-3.5" aria-hidden />
+                        {t(`projects.badges.${project.featured}`)}
+                      </span>
+                    )}
                     <a
                       href={mainUrl}
                       target="_blank"
@@ -79,18 +93,22 @@ export function ProjectsSection() {
                           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                           className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
                         />
-                      ) : (
+                      ) : project.cover ? (
                         <div
                           aria-hidden
-                          className="flex h-full w-full flex-col justify-end gap-1 bg-gradient-to-br from-primary/30 via-card to-card p-5 font-code text-xs transition-transform duration-300 group-hover:scale-105"
+                          className="relative flex h-full w-full flex-col justify-end gap-1 bg-gradient-to-br from-primary/30 via-card to-card p-5 font-code text-xs transition-transform duration-300 group-hover:scale-105"
                         >
-                          <TestTube className="mb-auto h-10 w-10 text-primary" />
-                          <span className="text-primary">Característica: Transferencias</span>
-                          <span className="text-muted-foreground">  Escenario: transferir entre cuentas</span>
-                          <span className="text-muted-foreground">    Dado que Ana inició sesión</span>
-                          <span className="text-muted-foreground">    Entonces ve el saldo actualizado ✓</span>
+                          <project.cover.icon className="absolute right-6 top-1/2 h-16 w-16 -translate-y-1/2 text-primary/30" />
+                          {project.cover.lines.map((line, i) => (
+                            <span
+                              key={i}
+                              className={cn('whitespace-pre', i === 0 ? 'text-primary' : 'text-muted-foreground')}
+                            >
+                              {line}
+                            </span>
+                          ))}
                         </div>
-                      )}
+                      ) : null}
                       <span className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-medium text-primary backdrop-blur-sm">
                         {t(`projects.${project.key}.category`)}
                       </span>
@@ -103,11 +121,20 @@ export function ProjectsSection() {
                     </CardHeader>
                     <CardContent className="flex-1">
                       <div className="flex flex-wrap gap-2">
-                        {project.techStack.map((tech) => (
+                        {project.techStack.slice(0, MAX_TECH).map((tech) => (
                           <Badge key={tech} variant="secondary">
                             {tech}
                           </Badge>
                         ))}
+                        {project.techStack.length > MAX_TECH && (
+                          <Badge
+                            variant="outline"
+                            className="border-primary/40 text-primary"
+                            title={project.techStack.slice(MAX_TECH).join(', ')}
+                          >
+                            +{project.techStack.length - MAX_TECH}
+                          </Badge>
+                        )}
                       </div>
                     </CardContent>
                     <CardFooter className="gap-2">

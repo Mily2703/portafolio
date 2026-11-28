@@ -7,6 +7,7 @@ import {
   Wrench,
   Database,
   TestTube,
+  Sprout,
   Github,
   Linkedin,
   Instagram,
@@ -30,15 +31,47 @@ export type Project = {
   techStack: string[];
   demoUrl?: string;
   repositoryUrl?: string;
-  /** id in placeholder-images.json; without it the card shows a generated cover */
+  /** id in placeholder-images.json; without it the card shows the generated cover below */
   image?: string;
+  /** Generated cover for projects without a screenshot: an icon and a few code-like lines */
+  cover?: {
+    icon: ComponentType<SVGProps<SVGSVGElement>>;
+    lines: string[];
+  };
+  /** Highlighted card with a badge (translation key projects.badges.<value>) */
+  featured?: 'thesis';
 };
 
 export const projects: Project[] = [
   {
+    key: 'yakuflow',
+    featured: 'thesis',
+    techStack: ['React', 'Vite', 'Three.js', 'Leaflet', 'ONNX Runtime', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Python', 'Random Forest', 'Docker'],
+    repositoryUrl: 'https://github.com/Irrigation-Peru/yakuflow-app',
+    cover: {
+      icon: Sprout,
+      lines: [
+        'yakuflow ▸ campaña agrícola',
+        '  1. estudios del sitio ✓',
+        '  5. cultivo → Random Forest ✓',
+        '  8. red de riego → modelo sustituto ✓',
+        '  9. informe ✓',
+      ],
+    },
+  },
+  {
     key: 'serenity',
     techStack: ['Java', 'Serenity BDD', 'Cucumber', 'Selenium', 'REST Assured', 'GitHub Actions'],
     repositoryUrl: 'https://github.com/Mily2703/serenity-qa-banca',
+    cover: {
+      icon: TestTube,
+      lines: [
+        'Característica: Transferencias',
+        '  Escenario: transferir entre cuentas',
+        '    Cuando transfiere a otra cuenta',
+        '    Entonces ve el saldo actualizado ✓',
+      ],
+    },
   },
   {
     key: 'gwm',
@@ -101,7 +134,7 @@ export type TimelineItem = {
 // Text for each item lives in locales/*/translation.json under journey.items.<key>
 export const timeline: TimelineItem[] = [
   { key: 'mibanco', type: 'work', highlights: 4, featured: 2 },
-  { key: 'upc', type: 'education', highlights: 2 },
+  { key: 'upc', type: 'education', highlights: 3 },
 ];
 
 export type SkillItem = {
@@ -141,6 +174,9 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Flask', prod: true },
       { name: 'Spring', icon: IconSpring },
       { name: '.NET', icon: IconDotNet },
+      { name: 'Node.js' },
+      { name: 'Express' },
+      { name: 'Prisma' },
       { name: 'APIs REST' },
       { name: 'JSON' },
     ],
@@ -152,6 +188,9 @@ export const skillGroups: SkillGroup[] = [
       { name: 'React', icon: IconReact },
       { name: 'Angular', icon: IconAngular },
       { name: 'Vue.js', icon: IconVue },
+      { name: 'Vite' },
+      { name: 'Three.js' },
+      { name: 'Leaflet' },
       { name: 'Tailwind CSS' },
     ],
   },
@@ -173,6 +212,8 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Databricks Dashboards', prod: true },
       { name: 'Spark SQL', prod: true },
       { name: 'pandas', prod: true },
+      { name: 'Random Forest' },
+      { name: 'ONNX' },
     ],
   },
   {
@@ -196,6 +237,7 @@ export const skillGroups: SkillGroup[] = [
       { name: 'GitHub' },
       { name: 'GitHub Actions' },
       { name: 'Maven' },
+      { name: 'Docker' },
       { name: 'Scrum' },
       { name: 'Claude' },
       { name: 'GitHub Copilot' },
