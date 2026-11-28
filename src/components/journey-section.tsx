@@ -1,16 +1,34 @@
 'use client';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { Award, Briefcase, GraduationCap, Languages, Sparkles } from 'lucide-react';
+import { Award, BadgeCheck, Briefcase, GraduationCap, Languages, Star } from 'lucide-react';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
-import { softSkills, timeline } from '@/lib/data';
+import { timeline } from '@/lib/data';
 
 const itemVariants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
 };
+
+function Bullet() {
+  return <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />;
+}
+
+/** Renders "Label: text" with the label in bold when the translation has a colon prefix. */
+function Highlight({ text }: { text: string }) {
+  const idx = text.indexOf(': ');
+  if (idx > 0 && idx < 40) {
+    return (
+      <span>
+        <strong className="font-semibold text-foreground">{text.slice(0, idx)}:</strong>{' '}
+        <span className="text-muted-foreground">{text.slice(idx + 2)}</span>
+      </span>
+    );
+  }
+  return <span className="text-muted-foreground">{text}</span>;
+}
 
 export function JourneySection() {
   const { ref, controls } = useScrollAnimation();
@@ -63,12 +81,29 @@ export function JourneySection() {
                         {item.type === 'education' && i === 0 ? (
                           <Award className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden />
                         ) : (
-                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+                          <Bullet />
                         )}
-                        <span>{t(`${base}.highlights.${i}`)}</span>
+                        <Highlight text={t(`${base}.highlights.${i}`)} />
                       </li>
                     ))}
                   </ul>
+                  {item.featured ? (
+                    <div className="mt-5 rounded-xl border border-primary/30 bg-primary/5 p-4">
+                      <p className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-primary">
+                        <Star className="h-3.5 w-3.5" aria-hidden /> {t('journey.featuredLabel')}
+                      </p>
+                      <p className="mt-1 font-headline font-bold">{t(`${base}.featured.title`)}</p>
+                      <p className="text-xs text-muted-foreground">{t(`${base}.featured.stack`)}</p>
+                      <ul className="mt-3 space-y-2 text-sm">
+                        {Array.from({ length: item.featured }, (_, i) => (
+                          <li key={i} className="flex gap-2">
+                            <Bullet />
+                            <Highlight text={t(`${base}.featured.highlights.${i}`)} />
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
                 </Card>
               </motion.li>
             );
@@ -79,15 +114,16 @@ export function JourneySection() {
           <motion.div variants={itemVariants}>
             <Card className="h-full bg-card/80 p-6 backdrop-blur-sm">
               <div className="mb-4 flex items-center gap-3">
-                <Sparkles className="h-6 w-6 text-primary" aria-hidden />
-                <h3 className="font-headline text-lg font-bold">{t('journey.softSkillsTitle')}</h3>
+                <BadgeCheck className="h-6 w-6 text-primary" aria-hidden />
+                <h3 className="font-headline text-lg font-bold">{t('journey.certificationsTitle')}</h3>
               </div>
-              <div className="flex flex-wrap gap-2">
-                {softSkills.map((skill) => (
-                  <Badge key={skill} variant="outline" className="border-primary/40">
-                    {t(`journey.softSkills.${skill}`)}
-                  </Badge>
-                ))}
+              <p className="font-medium">{t('journey.certification.name')}</p>
+              <p className="text-sm text-muted-foreground">{t('journey.certification.issuer')}</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Badge variant="secondary">{t('journey.certification.date')}</Badge>
+                <Badge variant="outline" className="border-primary/40">
+                  {t('journey.certification.credential')}
+                </Badge>
               </div>
             </Card>
           </motion.div>
@@ -107,7 +143,7 @@ export function JourneySection() {
                   <span className="text-muted-foreground">{t('journey.languages.intermediate')}</span>
                 </li>
               </ul>
-              <p className="mt-4 text-sm text-primary">{t('journey.availability')}</p>
+              <p className="mt-4 text-sm text-primary">{t('journey.banking')}</p>
             </Card>
           </motion.div>
         </div>

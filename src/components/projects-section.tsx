@@ -23,7 +23,7 @@ import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import Autoplay from 'embla-carousel-autoplay';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink, Github, TestTube } from 'lucide-react';
 
 export function ProjectsSection() {
   const { ref, controls } = useScrollAnimation();
@@ -64,14 +64,14 @@ export function ProjectsSection() {
               return (
                 <CarouselItem key={project.key} className="md:basis-1/2 lg:basis-1/3 pl-4">
                   <Card className="group flex h-full flex-col overflow-hidden shadow-lg transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-primary/50 hover:shadow-primary/20 bg-card/80 backdrop-blur-sm">
-                    {projectImage && (
-                      <a
-                        href={mainUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        tabIndex={-1}
-                        className="relative block aspect-video overflow-hidden"
-                      >
+                    <a
+                      href={mainUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      tabIndex={-1}
+                      className="relative block aspect-video overflow-hidden"
+                    >
+                      {projectImage ? (
                         <Image
                           src={projectImage.imageUrl}
                           alt={t('a11y.projectScreenshot', { name })}
@@ -79,11 +79,22 @@ export function ProjectsSection() {
                           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                           className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
                         />
-                        <span className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-medium text-primary backdrop-blur-sm">
-                          {t(`projects.${project.key}.category`)}
-                        </span>
-                      </a>
-                    )}
+                      ) : (
+                        <div
+                          aria-hidden
+                          className="flex h-full w-full flex-col justify-end gap-1 bg-gradient-to-br from-primary/30 via-card to-card p-5 font-code text-xs transition-transform duration-300 group-hover:scale-105"
+                        >
+                          <TestTube className="mb-auto h-10 w-10 text-primary" />
+                          <span className="text-primary">Característica: Transferencias</span>
+                          <span className="text-muted-foreground">  Escenario: transferir entre cuentas</span>
+                          <span className="text-muted-foreground">    Dado que Ana inició sesión</span>
+                          <span className="text-muted-foreground">    Entonces ve el saldo actualizado ✓</span>
+                        </div>
+                      )}
+                      <span className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-medium text-primary backdrop-blur-sm">
+                        {t(`projects.${project.key}.category`)}
+                      </span>
+                    </a>
                     <CardHeader>
                       <CardTitle className="font-headline text-xl group-hover:text-primary transition-colors">
                         {name}

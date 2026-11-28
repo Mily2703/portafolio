@@ -4,7 +4,7 @@
     "specialization": "Specialization:",
     "basedIn": "Based in:",
     "letsWorkTogether": "Let's Work Together",
-    "jobTitle": "Full Stack Developer",
+    "jobTitle": "Jr. Software Developer",
     "location": "Lima, Peru"
   },
   "nav": {
@@ -19,13 +19,13 @@
   "hero": {
     "greeting": "Let's meet!",
     "title": "I'm Milagros Tongo",
-    "subtitle": "Full Stack Developer.",
+    "subtitle": "Software Developer.",
     "myWorks": "My Works",
     "downloadCV": "Download CV"
   },
   "projects": {
     "title": "My Works",
-    "description": "Here are some of the projects I've worked on. Feel free to explore them.",
+    "description": "Personal and academic projects: from test automation to full web applications.",
     "peaceapp": {
       "name": "PeaceApp",
       "description": "Web app that allows you to report and view incidents based on your location, helping you make safe decisions in real time.",
@@ -47,19 +47,26 @@
       "category": "IoT · Web App"
     },
     "demo": "Live demo",
-    "code": "Code"
+    "code": "Code",
+    "serenity": {
+      "name": "Serenity QA Banca",
+      "category": "QA · Automation",
+      "description": "Suite of 12 Cucumber scenarios (written in Spanish) automating banking web flows (sign-up, account opening, transfers) and REST and SOAP services. Found and documented a real defect in transfers; CI with GitHub Actions."
+    }
   },
   "about": {
     "title": "About Me",
-    "description": "I am a passionate full-stack developer with a knack for creating dynamic and user-friendly web applications. With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life, from concept to deployment. I am always eager to learn new technologies and take on challenging projects.",
+    "description": "I am a final-year Software Engineering student with 1 year of experience at Mibanco (financial sector), where I build, ship and maintain production solutions: an internal web platform and automated processes with Python, SQL/PL-SQL and Databricks. My background covers backend (Java, Spring, C#/.NET, Python) and frontend (JavaScript, React, Angular), relational and non-relational databases, and using generative AI in development (Claude, GitHub Copilot). I focus on quality, testing, documentation and support.",
     "experienceLabel": "Experience",
-    "experienceValue": "3+ Years",
-    "projectsLabel": "Projects",
-    "projectsValue": "6+ Completed"
+    "experienceValue": "1 year · Mibanco",
+    "projectsLabel": "Software Eng. · UPC",
+    "projectsValue": "10th term · 93.5%",
+    "certLabel": "Certification",
+    "certValue": "Scrum Fundamentals"
   },
   "skills": {
     "title": "My Skills",
-    "description": "A look at the technologies and tools I excel in."
+    "description": "Languages, frameworks, data and quality tools I work with."
   },
   "contact": {
     "title": "Get in Touch",
@@ -89,37 +96,38 @@
   },
   "journey": {
     "title": "My Journey",
-    "description": "My education and experience so far.",
+    "description": "My professional experience and education.",
     "education": "Education",
     "work": "Experience",
     "items": {
       "upc": {
-        "title": "Software Engineering (8th term)",
+        "title": "Software Engineering (10th term)",
         "place": "Universidad Peruana de Ciencias Aplicadas (UPC) · Lima, Peru",
         "date": "Mar 2022 – Present",
         "highlights": [
-          "Honor Roll member on several occasions (top 10th, 5th and 3rd).",
-          "Team projects with Scrum covering web, mobile and IoT development."
+          "Honor Roll member on several occasions (top 10%).",
+          "93.5% of the curriculum completed."
         ]
       },
-      "tailoy": {
-        "title": "Cashier & Sales",
-        "place": "Tailoy · Lima, Peru",
-        "date": "Dec 2024 – Apr 2025",
+      "mibanco": {
+        "title": "Pre-professional Intern – Channel Strategy",
+        "place": "Mibanco – Banco de la Microempresa S.A. · Lima, Peru",
+        "date": "Oct 2025 – Present",
         "highlights": [
-          "Handled customer service and cash transactions with precision and responsibility.",
-          "Met daily and weekly sales targets.",
-          "Strengthened communication, organization and working under pressure."
-        ]
+          "Internal web app: analysis, development and rollout of a web platform (Python/Flask, HTML, CSS, JavaScript) for executive reporting and KPI tracking, integrated with Oracle and Databricks.",
+          "Automation and databases: scheduled processes and jobs (SQL, PL/SQL, Python) and migration of manual Excel and Oracle processes to Databricks, cutting run times by ~40%.",
+          "Support and maintenance: daily handling of incidents and requests on critical production processes; root-cause analysis with SQL and Python and implementation of fixes.",
+          "Requirements and documentation: requirements gathering with business and user areas and delivery of improvements; technical process documentation (rules, owners, controls and SLAs)."
+        ],
+        "featured": {
+          "title": "Automatic assignment of sales pairs",
+          "stack": "Python · pandas · Spark SQL · Databricks Jobs",
+          "highlights": [
+            "End-to-end development: daily production process that combines portfolio, leads, headcount and manager adjustments to assign ~4,800 business advisors to ~680 executives following business rules (workload caps, seniority, pair stability, departures and branch changes).",
+            "Quality and automated testing: 11 checks that route each alert to its owner and block publishing when errors are found; simulation run beforehand, backup and change log for traceability."
+          ]
+        }
       }
-    },
-    "softSkillsTitle": "Soft skills",
-    "softSkills": {
-      "communication": "Clear communication",
-      "teamwork": "Teamwork",
-      "adaptability": "Adaptability",
-      "proactivity": "Proactivity",
-      "empathy": "Empathy"
     },
     "languagesTitle": "Languages",
     "languages": {
@@ -128,7 +136,15 @@
       "native": "Native",
       "intermediate": "Intermediate"
     },
-    "availability": "Available for pre-professional internships and tech innovation projects."
+    "featuredLabel": "Featured project",
+    "certificationsTitle": "Certifications",
+    "certification": {
+      "name": "Scrum Fundamentals Certified (SFC)",
+      "issuer": "SCRUMstudy – Accreditation Body for Scrum and Agile",
+      "date": "Jun 2023",
+      "credential": "ID: 983965"
+    },
+    "banking": "Banking sector experience (Mibanco – Credicorp Group)."
   },
   "theme": {
     "light": "Light",

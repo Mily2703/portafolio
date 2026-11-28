@@ -1,4 +1,9 @@
 import {
+  ChartColumn,
+  Database,
+  FlaskConical,
+  Layers,
+  TestTube,
   Github,
   Linkedin,
   Instagram,
@@ -6,7 +11,6 @@ import {
 import {
   IconAngular,
   IconDotNet,
-  IconFlutter,
   IconGit,
   IconJava,
   IconJavascript,
@@ -23,10 +27,16 @@ export type Project = {
   techStack: string[];
   demoUrl?: string;
   repositoryUrl?: string;
-  image: string;
+  /** id in placeholder-images.json; without it the card shows a generated cover */
+  image?: string;
 };
 
 export const projects: Project[] = [
+  {
+    key: 'serenity',
+    techStack: ['Java', 'Serenity BDD', 'Cucumber', 'Selenium', 'REST Assured', 'GitHub Actions'],
+    repositoryUrl: 'https://github.com/Mily2703/serenity-qa-banca',
+  },
   {
     key: 'gwm',
     techStack: ['Angular', 'Spring', 'PostgreSQL', 'Tailwind CSS'],
@@ -55,18 +65,22 @@ export const projects: Project[] = [
 ];
 
 export const skills = [
+  { name: 'Java', icon: IconJava },
+  { name: 'Python', icon: IconPython },
+  { name: 'C# / .NET', icon: IconDotNet },
   { name: 'JavaScript', icon: IconJavascript },
+  { name: 'SQL · PL/SQL (Oracle)', icon: Database },
+  { name: 'Spring', icon: IconSpring },
+  { name: 'Flask', icon: FlaskConical },
   { name: 'React', icon: IconReact },
   { name: 'Angular', icon: IconAngular },
   { name: 'Vue.js', icon: IconVue },
-  { name: 'Python', icon: IconPython },
-  { name: 'Java', icon: IconJava },
-  { name: '.NET', icon: IconDotNet },
-  { name: 'Spring', icon: IconSpring },
-  { name: 'Flutter', icon: IconFlutter },
-  { name: 'SQL', icon: IconMySQL },
-  { name: 'NoSQL', icon: IconMongoDB },
-  { name: 'Git', icon: IconGit },
+  { name: 'Databricks', icon: Layers },
+  { name: 'pandas · Spark SQL', icon: ChartColumn },
+  { name: 'PostgreSQL · MySQL', icon: IconMySQL },
+  { name: 'MongoDB', icon: IconMongoDB },
+  { name: 'Serenity BDD · Selenium', icon: TestTube },
+  { name: 'Git · GitHub Actions', icon: IconGit },
 ];
 
 export const socialLinks = [
@@ -96,12 +110,12 @@ export type TimelineItem = {
   key: string;
   type: 'education' | 'work';
   highlights: number;
+  /** number of bullets for a featured project inside this item (journey.items.<key>.featured) */
+  featured?: number;
 };
 
 // Text for each item lives in locales/*/translation.json under journey.items.<key>
 export const timeline: TimelineItem[] = [
+  { key: 'mibanco', type: 'work', highlights: 4, featured: 2 },
   { key: 'upc', type: 'education', highlights: 2 },
-  { key: 'tailoy', type: 'work', highlights: 3 },
 ];
-
-export const softSkills = ['communication', 'teamwork', 'adaptability', 'proactivity', 'empathy'];

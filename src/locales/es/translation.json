@@ -4,7 +4,7 @@
     "specialization": "Especialización:",
     "basedIn": "Residente en:",
     "letsWorkTogether": "Trabajemos Juntos",
-    "jobTitle": "Desarrolladora Full Stack",
+    "jobTitle": "Desarrolladora de Software Jr.",
     "location": "Lima, Perú"
   },
   "nav": {
@@ -19,13 +19,13 @@
   "hero": {
     "greeting": "¡Conozcámonos!",
     "title": "Soy Milagros Tongo",
-    "subtitle": "Desarrolladora Full Stack.",
+    "subtitle": "Desarrolladora de Software.",
     "myWorks": "Mis Trabajos",
     "downloadCV": "Descargar CV"
   },
   "projects": {
     "title": "Mis Trabajos",
-    "description": "Estos son algunos de los proyectos en los que he trabajado. Siéntete libre de explorarlos.",
+    "description": "Proyectos personales y académicos: desde automatización de pruebas hasta aplicaciones web completas.",
     "peaceapp": {
       "name": "PeaceApp",
       "description": "Aplicación web que permite reportar y visualizar incidentes según tu ubicación, ayudándote a tomar decisiones seguras en tiempo real.",
@@ -47,19 +47,26 @@
       "category": "IoT · App Web"
     },
     "demo": "Ver demo",
-    "code": "Código"
+    "code": "Código",
+    "serenity": {
+      "name": "Serenity QA Banca",
+      "category": "QA · Automatización",
+      "description": "Suite de 12 escenarios Cucumber en español que automatiza flujos web de banca (registro, apertura de cuentas, transferencias) y servicios REST y SOAP. Detectó y documentó un defecto real en transferencias; CI con GitHub Actions."
+    }
   },
   "about": {
     "title": "Sobre Mí",
-    "description": "Soy una apasionada desarrolladora full-stack con un don para crear aplicaciones web dinámicas y fáciles de usar. Con una sólida base en tecnologías tanto de front-end como de back-end, disfruto dando vida a las ideas, desde el concepto hasta el despliegue. Siempre estoy ansiosa por aprender nuevas tecnologías y asumir proyectos desafiantes.",
+    "description": "Soy estudiante de último ciclo de Ingeniería de Software con 1 año de experiencia en Mibanco (sector financiero), donde desarrollo, implemento y mantengo soluciones en producción: una plataforma web interna y procesos automatizados con Python, SQL/PL-SQL y Databricks. Tengo formación en backend (Java, Spring, C#/.NET, Python) y frontend (JavaScript, React, Angular), bases de datos relacionales y no relacionales, y uso IA generativa en el desarrollo (Claude, GitHub Copilot). Me enfoco en la calidad, las pruebas, la documentación y el soporte.",
     "experienceLabel": "Experiencia",
-    "experienceValue": "3+ Años",
-    "projectsLabel": "Proyectos",
-    "projectsValue": "6+ Completados"
+    "experienceValue": "1 año · Mibanco",
+    "projectsLabel": "Ing. de Software · UPC",
+    "projectsValue": "10mo ciclo · 93.5%",
+    "certLabel": "Certificación",
+    "certValue": "Scrum Fundamentals"
   },
   "skills": {
     "title": "Mis Habilidades",
-    "description": "Un vistazo a las tecnologías y herramientas en las que destaco."
+    "description": "Lenguajes, frameworks, datos y herramientas de calidad con los que trabajo."
   },
   "contact": {
     "title": "Ponte en Contacto",
@@ -89,37 +96,38 @@
   },
   "journey": {
     "title": "Mi Trayectoria",
-    "description": "Mi formación y experiencia hasta ahora.",
+    "description": "Mi experiencia profesional y formación.",
     "education": "Educación",
     "work": "Experiencia",
     "items": {
       "upc": {
-        "title": "Ingeniería de Software (8vo ciclo)",
+        "title": "Ingeniería de Software (10mo ciclo)",
         "place": "Universidad Peruana de Ciencias Aplicadas (UPC) · Lima, Perú",
         "date": "Mar 2022 – Presente",
         "highlights": [
-          "Miembro del Cuadro de Honor en diversas ocasiones (décimo, quinto y tercio superior).",
-          "Proyectos en equipo con Scrum: desarrollo web, móvil e IoT."
+          "Miembro del Cuadro de Honor en diversas ocasiones (décimo superior).",
+          "93.5% de avance curricular."
         ]
       },
-      "tailoy": {
-        "title": "Cajera y Ventas",
-        "place": "Tailoy · Lima, Perú",
-        "date": "Dic 2024 – Abr 2025",
+      "mibanco": {
+        "title": "Practicante Preprofesional – Estrategia de Canales",
+        "place": "Mibanco – Banco de la Microempresa S.A. · Lima, Perú",
+        "date": "Oct 2025 – Actual",
         "highlights": [
-          "Gestioné con alta precisión y responsabilidad la atención al cliente y las transacciones en caja.",
-          "Alcancé objetivos diarios y semanales en el área de ventas.",
-          "Desarrollé habilidades de comunicación, organización y manejo de la presión."
-        ]
+          "Aplicación web interna: análisis, desarrollo e implementación de una plataforma web (Python/Flask, HTML, CSS, JavaScript) para reportería ejecutiva y seguimiento de indicadores, integrada con Oracle y Databricks.",
+          "Automatización y bases de datos: programación de procesos y jobs (SQL, PL/SQL, Python) y migración de procesos manuales de Excel y Oracle a Databricks, reduciendo ~40% los tiempos de ejecución.",
+          "Soporte y mantenimiento: atención diaria de incidencias y requerimientos en procesos críticos en producción; análisis de causa raíz con SQL y Python e implementación de correcciones.",
+          "Requerimientos y documentación: levantamiento con áreas usuarias y de negocio e implementación de mejoras; documentación técnica de procesos (reglas, responsables, controles y SLAs)."
+        ],
+        "featured": {
+          "title": "Asignación automática de duplas comerciales",
+          "stack": "Python · pandas · Spark SQL · Databricks Jobs",
+          "highlights": [
+            "Desarrollo end-to-end: proceso diario en producción que integra cartera, leads, dotación y ajustes de las jefaturas para asignar ~4,800 asesores de negocio a ~680 ejecutivos según reglas de negocio (topes de carga, antigüedad, estabilidad de duplas, ceses y cambios de agencia).",
+            "Calidad y pruebas automatizadas: 11 controles que clasifican cada alerta por responsable y bloquean la publicación si detectan errores; ejecución previa en simulación, respaldo y log de movimientos para trazabilidad."
+          ]
+        }
       }
-    },
-    "softSkillsTitle": "Habilidades blandas",
-    "softSkills": {
-      "communication": "Comunicación clara",
-      "teamwork": "Trabajo en equipo",
-      "adaptability": "Adaptabilidad",
-      "proactivity": "Proactividad",
-      "empathy": "Empatía"
     },
     "languagesTitle": "Idiomas",
     "languages": {
@@ -128,7 +136,15 @@
       "native": "Nativo",
       "intermediate": "Intermedio"
     },
-    "availability": "Disponible para prácticas preprofesionales y proyectos de innovación tecnológica."
+    "featuredLabel": "Proyecto destacado",
+    "certificationsTitle": "Certificaciones",
+    "certification": {
+      "name": "Scrum Fundamentals Certified (SFC)",
+      "issuer": "SCRUMstudy – Accreditation Body for Scrum and Agile",
+      "date": "Jun 2023",
+      "credential": "ID: 983965"
+    },
+    "banking": "Experiencia en el sector bancario (Mibanco – Grupo Credicorp)."
   },
   "theme": {
     "light": "Claro",

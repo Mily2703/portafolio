@@ -6,23 +6,23 @@ import { ThemeProvider } from '@/components/theme-provider';
 import { I18nProvider } from '@/components/i18n-provider';
 
 const description =
-  'Portafolio de Milagros Tongo, desarrolladora Full Stack y estudiante de Ingeniería de Software en la UPC (Lima, Perú). Proyectos con Angular, Vue, React, Spring y más.';
+  'Portafolio de Milagros Tongo, desarrolladora de software Jr. (Java, Python, .NET, SQL) con experiencia en el sector financiero (Mibanco) y estudiante de último ciclo de Ingeniería de Software en la UPC, Lima.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Milagros Tongo · Full Stack Developer',
+    default: 'Milagros Tongo · Desarrolladora de Software',
     template: '%s · Milagros Tongo',
   },
   description,
-  keywords: ['Milagros Tongo', 'Full Stack Developer', 'Desarrolladora Full Stack', 'Portafolio', 'Ingeniería de Software', 'UPC', 'Lima', 'Perú'],
+  keywords: ['Milagros Tongo', 'Desarrolladora de Software', 'Software Developer', 'Java', 'Python', '.NET', 'SQL', 'Databricks', 'QA', 'Mibanco', 'UPC', 'Lima', 'Perú'],
   authors: [{ name: 'Milagros Tongo' }],
   creator: 'Milagros Tongo',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     url: '/',
-    title: 'Milagros Tongo · Full Stack Developer',
+    title: 'Milagros Tongo · Desarrolladora de Software',
     description,
     siteName: 'Milagros Tongo',
     locale: 'es_PE',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Milagros Tongo · Full Stack Developer',
+    title: 'Milagros Tongo · Desarrolladora de Software',
     description,
     images: ['/yop-spider-verse.png'],
   },
