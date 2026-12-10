@@ -25,5 +25,5 @@ RESEND_API_KEY=tu_api_key
 
 ## Despliegue
 
-Desplegado en [Vercel](https://vercel.com/). Cada push a `main` publica una nueva versión.
+Desplegado en [Vercel](https://vercel.com/): https://milagros-tongo.vercel.app Cada push a `main` publica una nueva versión.
 Variables de entorno necesarias en Vercel: `RESEND_API_KEY` (y opcionalmente `NEXT_PUBLIC_SITE_URL` con el dominio final).
